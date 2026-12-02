@@ -2,7 +2,7 @@
 Decisions: [[P163-card-editor|decisions/P163-card-editor]] · Handoff: [[2026-12-02-P163]]
 
 - **Phase A (wide screen, PC):** rounds 5–7 built; round 6 approved; round 7 (frame line × thickness) on :8100 awaiting owner.
-- **Phase B:** web at phone width (owner checks on PC, narrow window). 2.12 evening: owner feedback on the 390px screen → designer frame `~/work/kehilot-drafts/p163-card-editor/P163-B-phone.html` in progress; then owner approval → failing e2e of his steps → build.
+- **Phase B:** web at phone width (owner checks on PC, narrow window). 2.12 evening: owner feedback on the 390px screen → designer frame sent to owner 18:56: https://claude.ai/artifact/XdAVdbzCp4Hdv1A9oisFRF (`~/work/kehilot-drafts/p163-card-editor/P163-B-phone.html`), 3 open questions; then owner approval → failing e2e of his steps → build.
 - **Phase C:** native — not started.
 - Not deployed. Branch `feat/p163-card-editor` @ 2dd96c31 (worktree `~/work/kehilot-wt-p163`); work branch `feat/p163-r5` (`~/work/kehilot-wt-p163r5`).
 
