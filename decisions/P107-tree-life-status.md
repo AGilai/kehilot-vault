@@ -1,0 +1,13 @@
+---
+topic: P90/P107 העץ: לב, סיווג ומצב
+related: [[P153-community-members]], [[P136-date-reminders]]
+---
+# P90/P107 העץ: לב, סיווג ומצב — decisions
+
+| Date | Decision (owner) | Notes |
+|---|---|---|
+| 28.10 | Gabbai sees the whole tree; Kohen/Levi default from father, editable; keep kippah figures; icon + first name only, details on tap; phone-first | family tree §17 |
+| 18.11 | One positive control: heart + "ב״ה בריא/ה"; tapping opens other states; no stark word on the main screen | P107 |
+| 18.11 22:40 | He meant the MAIN design (one control, sheet with 3 rows), not the alternative |  |
+| 19.11 | ז״ל saves immediately on confirm |  |
+| 24.11 | Never write "דמות/דמויות" on screen |  |
