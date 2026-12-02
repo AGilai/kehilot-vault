@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P64.html`
 
 ![[designs/img/P64.jpg]]
+![[designs/img/P64-2.jpg]]
 

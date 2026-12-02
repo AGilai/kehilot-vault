@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P95-home-promoted.html`
 
 ![[designs/img/P95-home-promoted.jpg]]
+![[designs/img/P95-home-promoted-2.jpg]]
 

@@ -19,10 +19,12 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot-drafts/p163-card-editor/P163-r5-wide.html`
 
 ![[designs/img/P163-r5-wide.jpg]]
+![[designs/img/P163-r5-wide-2.jpg]]
 
 ## P163-card-editor
 - Date: 2026-12-02 13:00 (Israel time)
 - Source: `~/work/kehilot-drafts/p163-card-editor/P163-card-editor.html`
 
 ![[designs/img/P163-card-editor.jpg]]
+![[designs/img/P163-card-editor-2.jpg]]
 

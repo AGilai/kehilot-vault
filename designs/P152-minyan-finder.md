@@ -13,4 +13,8 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P152-minyan-finder.html`
 
 ![[designs/img/P152-minyan-finder.jpg]]
+![[designs/img/P152-minyan-finder-2.jpg]]
+![[designs/img/P152-minyan-finder-3.jpg]]
+![[designs/img/P152-minyan-finder-4.jpg]]
+![[designs/img/P152-minyan-finder-5.jpg]]
 

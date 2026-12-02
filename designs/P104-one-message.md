@@ -13,4 +13,8 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P104-one-message.html`
 
 ![[designs/img/P104-one-message.jpg]]
+![[designs/img/P104-one-message-2.jpg]]
+![[designs/img/P104-one-message-3.jpg]]
+![[designs/img/P104-one-message-4.jpg]]
+![[designs/img/P104-one-message-5.jpg]]
 

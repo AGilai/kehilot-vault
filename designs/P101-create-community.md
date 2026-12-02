@@ -13,4 +13,8 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P101-create-community.html`
 
 ![[designs/img/P101-create-community.jpg]]
+![[designs/img/P101-create-community-2.jpg]]
+![[designs/img/P101-create-community-3.jpg]]
+![[designs/img/P101-create-community-4.jpg]]
+![[designs/img/P101-create-community-5.jpg]]
 

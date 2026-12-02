@@ -13,10 +13,12 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P107-tree-life-status.html`
 
 ![[designs/img/P107-tree-life-status.jpg]]
+![[designs/img/P107-tree-life-status-2.jpg]]
 
 ## P90-tree-gabbai
 - Date: 2026-11-13 09:43 (Israel time)
 - Source: `~/work/kehilot/design/mockups/frames/P90-tree-gabbai.html`
 
 ![[designs/img/P90-tree-gabbai.jpg]]
+![[designs/img/P90-tree-gabbai-2.jpg]]
 

@@ -13,6 +13,7 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P97b-opening-scene.html`
 
 ![[designs/img/P97b-opening-scene.jpg]]
+![[designs/img/P97b-opening-scene-2.jpg]]
 
 ## P97-opening-screen
 - Date: 2026-11-16 18:59 (Israel time)

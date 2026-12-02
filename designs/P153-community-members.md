@@ -13,4 +13,6 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot-drafts/p153/P153-members-one-view.html`
 
 ![[designs/img/P153-members-one-view.jpg]]
+![[designs/img/P153-members-one-view-2.jpg]]
+![[designs/img/P153-members-one-view-3.jpg]]
 

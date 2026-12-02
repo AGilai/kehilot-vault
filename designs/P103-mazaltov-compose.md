@@ -13,4 +13,7 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P103-mazaltov-compose.html`
 
 ![[designs/img/P103-mazaltov-compose.jpg]]
+![[designs/img/P103-mazaltov-compose-2.jpg]]
+![[designs/img/P103-mazaltov-compose-3.jpg]]
+![[designs/img/P103-mazaltov-compose-4.jpg]]
 

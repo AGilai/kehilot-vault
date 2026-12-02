@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot/design/mockups/frames/P105-sheet-brand.html`
 
 ![[designs/img/P105-sheet-brand.jpg]]
+![[designs/img/P105-sheet-brand-2.jpg]]
 

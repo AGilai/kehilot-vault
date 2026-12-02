@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P108-one-print.html`
 
 ![[designs/img/P108-one-print.jpg]]
+![[designs/img/P108-one-print-2.jpg]]
 

@@ -14,6 +14,8 @@ Artifact links found in this topic's notes and the board: none
 - Also at: `~/work/kehilot/design/mockups/frames/P83-candles.html`
 
 ![[designs/img/P83-candles.jpg]]
+![[designs/img/P83-candles-2.jpg]]
+![[designs/img/P83-candles-3.jpg]]
 
 ## P83
 - Date: 2026-11-10 11:56 (Israel time)
@@ -21,4 +23,5 @@ Artifact links found in this topic's notes and the board: none
 - Also at: `~/work/kehilot/design/mockups/frames/P83.html`
 
 ![[designs/img/P83.jpg]]
+![[designs/img/P83-2.jpg]]
 

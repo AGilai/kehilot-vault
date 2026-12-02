@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot/design/mockups/frames/P118-event-condolence-cards.html`
 
 ![[designs/img/P118-event-condolence-cards.jpg]]
+![[designs/img/P118-event-condolence-cards-2.jpg]]
 

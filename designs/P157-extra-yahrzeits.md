@@ -13,4 +13,5 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot-drafts/p157-extra-yahrzeits/P157-extra-yahrzeits.html`
 
 ![[designs/img/P157-extra-yahrzeits.jpg]]
+![[designs/img/P157-extra-yahrzeits-2.jpg]]
 

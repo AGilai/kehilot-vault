@@ -13,4 +13,6 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot/design/mockups/frames/P121-channels-members-colour.html`
 
 ![[designs/img/P121-channels-members-colour.jpg]]
+![[designs/img/P121-channels-members-colour-2.jpg]]
+![[designs/img/P121-channels-members-colour-3.jpg]]
 

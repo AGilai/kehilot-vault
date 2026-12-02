@@ -13,6 +13,7 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P106c-whatsnew-rotate.html`
 
 ![[designs/img/P106c-whatsnew-rotate.jpg]]
+![[designs/img/P106c-whatsnew-rotate-2.jpg]]
 
 ## P106d-now-line
 - Date: 2026-11-19 09:08 (Israel time)
@@ -25,4 +26,6 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P106-home-wide.html`
 
 ![[designs/img/P106-home-wide.jpg]]
+![[designs/img/P106-home-wide-2.jpg]]
+![[designs/img/P106-home-wide-3.jpg]]
 

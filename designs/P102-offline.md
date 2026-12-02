@@ -13,4 +13,6 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P102-offline.html`
 
 ![[designs/img/P102-offline.jpg]]
+![[designs/img/P102-offline-2.jpg]]
+![[designs/img/P102-offline-3.jpg]]
 

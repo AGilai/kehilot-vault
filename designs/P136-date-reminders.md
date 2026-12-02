@@ -13,4 +13,7 @@ Artifact links found in this topic's notes and the board: [artifact](https://cla
 - Source: `~/work/kehilot/design/mockups/frames/P136-date-reminders.html`
 
 ![[designs/img/P136-date-reminders.jpg]]
+![[designs/img/P136-date-reminders-2.jpg]]
+![[designs/img/P136-date-reminders-3.jpg]]
+![[designs/img/P136-date-reminders-4.jpg]]
 

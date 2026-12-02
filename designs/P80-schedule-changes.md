@@ -14,4 +14,5 @@ Artifact links found in this topic's notes and the board: none
 - Also at: `~/work/kehilot-drafts/p80/P80.html`
 
 ![[designs/img/P80.jpg]]
+![[designs/img/P80-2.jpg]]
 

@@ -13,12 +13,16 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P139-invite-onboarding.html`
 
 ![[designs/img/P139-invite-onboarding.jpg]]
+![[designs/img/P139-invite-onboarding-2.jpg]]
+![[designs/img/P139-invite-onboarding-3.jpg]]
 
 ## P137-invite-code-signin
 - Date: 2026-11-26 09:27 (Israel time)
 - Source: `~/work/kehilot/design/mockups/frames/P137-invite-code-signin.html`
 
 ![[designs/img/P137-invite-code-signin.jpg]]
+![[designs/img/P137-invite-code-signin-2.jpg]]
+![[designs/img/P137-invite-code-signin-3.jpg]]
 
 ## P135-person-form-order
 - Date: 2026-11-25 20:20 (Israel time)
@@ -48,4 +52,5 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P130-invites.html`
 
 ![[designs/img/P130-invites.jpg]]
+![[designs/img/P130-invites-2.jpg]]
 

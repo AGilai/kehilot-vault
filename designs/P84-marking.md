@@ -13,6 +13,7 @@ Artifact links found in this topic's notes and the board: none
 - Source: `~/work/kehilot/design/mockups/frames/P84b-marking-pen.html`
 
 ![[designs/img/P84b-marking-pen.jpg]]
+![[designs/img/P84b-marking-pen-2.jpg]]
 
 ## P84-marking
 - Date: 2026-11-11 15:06 (Israel time)
@@ -27,4 +28,5 @@ Artifact links found in this topic's notes and the board: none
 - Also at: `~/work/kehilot-drafts/sheet-lab/object-editor/p84.html`
 
 ![[designs/img/P84.jpg]]
+![[designs/img/P84-2.jpg]]
 
