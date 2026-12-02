@@ -8,6 +8,13 @@ Decisions: [[decisions/P163-card-editor]]
 
 Artifact links found in this topic's notes and the board: [artifact](https://claude.ai/artifact/9fMZjF1fQurCM1Hwea6gUG) · [artifact](https://claude.ai/artifact/F86MXxGk5dArrxZPKpQzg3) · [artifact](https://claude.ai/artifact/XdAVdbzCp4Hdv1A9oisFRF)
 
+## P163-B2-text-tab
+- Date: 2026-12-02 20:15 (Israel time)
+- Source: `~/work/kehilot-drafts/p163-card-editor/P163-B2-text-tab.html`
+- Round B2 (phone width): 4th tab "טקסט" replaces the word bar; "סימון מילים" mode with הכול · אף מילה · כל השורה; "כותבים: …" line
+
+![[designs/img/P163-B2-text-tab.jpg]]
+
 ## P163-B-phone
 - Date: 2026-12-02 18:55 (Israel time)
 - Source: `~/work/kehilot-drafts/p163-card-editor/P163-B-phone.html`
