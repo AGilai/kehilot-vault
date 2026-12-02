@@ -11,3 +11,6 @@ Design: [[designs/android-beta]]
 | 24.11 | Silent-push native step deferred to the next native build |  |
 | 24.11 night | Beta join page /beta decorated with screenshots and avatars; publish only when both join links are ready | P126 |
 | 27.11 | Do not suggest home-screen shortcuts for the group link |  |
+| 2.12 | **Updates apply without waiting for a cold start**: stay on Expo's delivery; our code checks when the app comes back to the screen (checkForUpdateAsync / fetchUpdateAsync) and switches (reloadAsync) at a safe moment — back after >1 min in the background → reload at once; mid-task → a small "גרסה חדשה מוכנה · רענון" line, never interrupting typing. No native change | owner 22:53 "OK"; for 3.12, design first |
+| 2.12 | Phones report their native runtime version too (to tell "stuck on an old build" from "not opened") | proposed with the above; for 3.12 |
+| 2.12 | Tali (G36XG2) is on an old build stuck at 0.1.134 → reinstall from Play (as Eilon did 1.12) | owner to tell her |
