@@ -22,3 +22,4 @@ related: [[P162-cards-in-app]], [[P84-marking]]
 | 2.12 | Card icon on screen = the two-colour icon (as in the picker); print stays one colour | |
 | 2.12 | **Round 6 approved** ("at last I'm happy, this is what I wanted") | :8100 build f1e2059c |
 | 2.12 | **Frame (round 7) approved**: line (בלי/רציף/כפול/מקווקו/נקודות) × thickness 0.25/0.45/0.7/1.1/1.6 mm × colour; old cards mapped, look unchanged | frame "סבב 7" |
+| 2.12 | **Phase B (web at phone width):** the card is too big and leaves little room for the controls; save/cancel as icons in the top bar; the סימון מילים / עיצוב / חזרה להצעה row to be removed or compacted for space | owner 18:45–18:50; designer frame P163-B-phone.html in progress |
