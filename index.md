@@ -1,6 +1,6 @@
 # Kehilot vault — index
 
-Map of every topic. Live status: [[board]]. Rules for sessions: README.
+Map of every topic. Live status: [[board]]. Rules for sessions: README. Team rules: [[rules/working-rules]]. Product rules: [[rules/P163-card-editor-rules]].
 
 ## Home & schedule
 - [[P80-schedule-changes]] — P80 שינוי זמני בזמני התפילות

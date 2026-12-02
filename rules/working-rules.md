@@ -10,6 +10,9 @@ Standing rules from the owner, one line each. Date in front when known. Back to 
 - Every design goes to the owner for approval (frame screenshots) after the copy editor and before any dev build.
 - Frames use the app's real figures and must match the quality of the earlier frames (P56 / P59b) before they are sent.
 - 2.12: UI iterations go through a local :8100 build as the approval bed: quick rounds, one platform, no full tests until approved.
+- 2.12: design before build; then a test of the owner's exact steps that fails on the current build; then the fix; send each round the moment it passes.
+- 2.12: every frame goes into this vault too (designs/<topic>.md: preview, link, source path).
+- 2.12: product rules of a feature are kept as one readable page in rules/ (e.g. [[rules/P163-card-editor-rules]]), updated with each decision.
 - Simple fixed-format tools from known data, not general guess-everything wizards; sanity-check with real counts.
 - 23.11: every screen that edits a designed box reuses the one shared box control, no parallel copy of its logic.
 - 24.11: a message is either designed (box only) or text, with an explicit switch; never guess.
@@ -23,6 +26,7 @@ Standing rules from the owner, one line each. Date in front when known. Back to 
 ## Testing and QA
 - Every deploy gets the full standing QA checklist on dev, in both Neria communities, before reporting.
 - Before saying "ready", open dev with real data and compare to the owner's settled decisions.
+- 2.12: a UI test checks what the owner SEES (on screen, tappable at its place), not only that an element exists (the font list existed below the screen).
 - Text fields: test with a composing keyboard (IME) and the owner's exact steps; expo in a worktree needs --clear.
 - Dry runs on real data feed the app's real API shape, not a hand-made one.
 - 30.11: all heavy test runs go to the 8-CPU runner (tools/*_tests_remote.sh); state it in every agent brief.
