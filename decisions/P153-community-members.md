@@ -3,6 +3,7 @@ topic: P153 חברי הקהילה
 related: [[P130-invites]], [[P64-directory]]
 ---
 # P153 חברי הקהילה — decisions
+Design: [[designs/P153-community-members]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

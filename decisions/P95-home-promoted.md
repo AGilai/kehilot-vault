@@ -3,6 +3,7 @@ topic: P95 מה חדש בקהילה
 related: [[P106-home-wide]], [[P119-message-detail]]
 ---
 # P95 מה חדש בקהילה — decisions
+Design: [[designs/P95-home-promoted]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

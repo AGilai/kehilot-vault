@@ -3,6 +3,7 @@ topic: P83 סידור הגיליון השבועי
 related: [[P94-holiday-sections]], [[P105-sheet-brand]], [[P84-marking]]
 ---
 # P83 סידור הגיליון השבועי — decisions
+Design: [[designs/P83-sheet-layout]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

@@ -3,6 +3,7 @@ topic: פריסות ל-dev
 related: [[android-beta]], [[ios]]
 ---
 # פריסות ל-dev — decisions
+Design: [[designs/deploys]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

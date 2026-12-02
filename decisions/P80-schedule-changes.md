@@ -3,6 +3,7 @@ topic: P80 שינוי זמני בזמני התפילות
 related: [[P86-updates]], [[P91-home-week-change]], [[P85-home-times]]
 ---
 # P80 שינוי זמני בזמני התפילות — decisions
+Design: [[designs/P80-schedule-changes]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

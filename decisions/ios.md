@@ -3,6 +3,7 @@ topic: אייפון ו-TestFlight
 related: [[android-beta]], [[deploys]]
 ---
 # אייפון ו-TestFlight — decisions
+Design: [[designs/ios]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

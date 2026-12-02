@@ -3,6 +3,7 @@ topic: בטא באנדרואיד
 related: [[deploys]], [[ios]]
 ---
 # בטא באנדרואיד — decisions
+Design: [[designs/android-beta]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

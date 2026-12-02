@@ -3,6 +3,7 @@ topic: P105 פס המותג בגיליון
 related: [[P83-sheet-layout]]
 ---
 # P105 פס המותג בגיליון — decisions
+Design: [[designs/P105-sheet-brand]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

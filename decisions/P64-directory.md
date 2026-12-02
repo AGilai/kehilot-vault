@@ -3,6 +3,7 @@ topic: P64 אלפון הקהילה
 related: [[P153-community-members]]
 ---
 # P64 אלפון הקהילה — decisions
+Design: [[designs/P64-directory]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

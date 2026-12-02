@@ -3,6 +3,7 @@ topic: P103 הודעת מזל טוב
 related: [[P104-one-message]], [[P118-condolence-cards]]
 ---
 # P103 הודעת מזל טוב — decisions
+Design: [[designs/P103-mazaltov-compose]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

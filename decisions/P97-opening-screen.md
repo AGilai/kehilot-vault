@@ -3,6 +3,7 @@ topic: P97 "החלון" מסך פתיחה
 related: [[P96-community-pages]]
 ---
 # P97 "החלון" מסך פתיחה — decisions
+Design: [[designs/P97-opening-screen]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

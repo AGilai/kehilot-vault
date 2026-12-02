@@ -3,6 +3,7 @@ topic: P102 עובד בלי אינטרנט
 related: [[P99-update-required]]
 ---
 # P102 עובד בלי אינטרנט — decisions
+Design: [[designs/P102-offline]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

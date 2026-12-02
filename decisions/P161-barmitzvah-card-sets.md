@@ -3,6 +3,7 @@ topic: P161 כרטיסי בר מצווה
 related: [[P162-cards-in-app]], [[cards]]
 ---
 # P161 כרטיסי בר מצווה — decisions
+Design: [[designs/P161-barmitzvah-card-sets]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

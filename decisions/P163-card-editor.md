@@ -3,6 +3,7 @@ topic: P163 card editor (עורך הכרטיס)
 related: [[P162-cards-in-app]], [[P84-marking]]
 ---
 # P163 · עורך הכרטיס — decisions
+Design: [[designs/P163-card-editor]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

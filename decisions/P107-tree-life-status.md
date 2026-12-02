@@ -3,6 +3,7 @@ topic: P90/P107 העץ: לב, סיווג ומצב
 related: [[P153-community-members]], [[P136-date-reminders]]
 ---
 # P90/P107 העץ: לב, סיווג ומצב — decisions
+Design: [[designs/P107-tree-life-status]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

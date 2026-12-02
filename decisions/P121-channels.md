@@ -3,6 +3,7 @@ topic: P121 ערוצים: מי בערוץ וצבע
 related: [[P122-navigation]]
 ---
 # P121 ערוצים: מי בערוץ וצבע — decisions
+Design: [[designs/P121-channels]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

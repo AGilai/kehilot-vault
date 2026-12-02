@@ -3,6 +3,7 @@ topic: P96 דפי קהילות והחיפוש
 related: [[P97-opening-screen]], [[P152-minyan-finder]]
 ---
 # P96 דפי קהילות והחיפוש — decisions
+Design: [[designs/P96-community-pages]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

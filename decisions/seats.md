@@ -3,6 +3,7 @@ topic: מקומות: חוקי יסוד
 related: [[P109-seats-one-screen]]
 ---
 # מקומות: חוקי יסוד — decisions
+Design: [[designs/seats]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

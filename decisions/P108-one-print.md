@@ -3,6 +3,7 @@ topic: P108 הדפסה אחת
 related: [[P100-print-times]], [[P106-home-wide]]
 ---
 # P108 הדפסה אחת — decisions
+Design: [[designs/P108-one-print]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

@@ -3,6 +3,7 @@ topic: P106 הבית במסך רחב
 related: [[P108-one-print]], [[P95-home-promoted]]
 ---
 # P106 הבית במסך רחב — decisions
+Design: [[designs/P106-home-wide]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

@@ -3,6 +3,7 @@ topic: P118 השתתפות בצער בכרטיסים
 related: [[P103-mazaltov-compose]], [[P161-barmitzvah-card-sets]]
 ---
 # P118 השתתפות בצער בכרטיסים — decisions
+Design: [[designs/P118-condolence-cards]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

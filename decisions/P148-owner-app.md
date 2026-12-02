@@ -3,6 +3,7 @@ topic: P148 אפליקציית בעל המערכת
 related: [[P101-create-community]]
 ---
 # P148 אפליקציית בעל המערכת — decisions
+Design: [[designs/P148-owner-app]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

@@ -3,6 +3,7 @@ topic: ארכיטקטורה ועקרונות
 related: [[deploys]]
 ---
 # ארכיטקטורה ועקרונות — decisions
+Design: [[designs/architecture]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

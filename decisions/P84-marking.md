@@ -3,6 +3,7 @@ topic: P84 עורך תיבה וסימון מילים
 related: [[P163-card-editor]], [[P83-sheet-layout]]
 ---
 # P84 עורך תיבה וסימון מילים — decisions
+Design: [[designs/P84-marking]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

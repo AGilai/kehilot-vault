@@ -3,6 +3,7 @@ topic: כרטיסי ברכה (card sets)
 related: [[P161-barmitzvah-card-sets]], [[P162-cards-in-app]], [[P163-card-editor]]
 ---
 # כרטיסי ברכה (card sets) — decisions
+Design: [[designs/cards]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

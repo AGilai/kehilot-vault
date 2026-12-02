@@ -3,6 +3,7 @@ topic: התראות ופעמון
 related: [[P86-updates]]
 ---
 # התראות ופעמון — decisions
+Design: [[designs/push-notifications]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

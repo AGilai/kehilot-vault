@@ -3,6 +3,7 @@ topic: P114 תזכורות מקומות
 related: [[P113-seats-claim-mode]]
 ---
 # P114 תזכורות מקומות — decisions
+Design: [[designs/P114-seat-reminders]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

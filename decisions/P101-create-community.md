@@ -3,6 +3,7 @@ topic: P101 הקמת קהילה
 related: [[P148-owner-app]], [[P130-invites]]
 ---
 # P101 הקמת קהילה — decisions
+Design: [[designs/P101-create-community]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

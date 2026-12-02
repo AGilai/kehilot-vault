@@ -3,6 +3,7 @@ topic: P130-P139 הזמנות והצטרפות
 related: [[P153-community-members]], [[P101-create-community]]
 ---
 # P130-P139 הזמנות והצטרפות — decisions
+Design: [[designs/P130-invites]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

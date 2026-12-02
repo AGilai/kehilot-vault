@@ -3,6 +3,7 @@ topic: P162 כרטיסים באפליקציה
 related: [[cards]], [[P163-card-editor]], [[P161-barmitzvah-card-sets]]
 ---
 # P162 כרטיסים באפליקציה — decisions
+Design: [[designs/P162-cards-in-app]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

@@ -3,6 +3,7 @@ topic: P94 מקטע לחג / מקטע מיוחד / תבניות וגיליונו
 related: [[P83-sheet-layout]], [[P83-candles]]
 ---
 # P94 מקטע לחג / מקטע מיוחד / תבניות וגיליונות — decisions
+Design: [[designs/P94-holiday-sections]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

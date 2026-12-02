@@ -3,6 +3,7 @@ topic: P98 קבצים מצורפים
 related: [[P104-one-message]]
 ---
 # P98 קבצים מצורפים — decisions
+Design: [[designs/P98-attachments]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

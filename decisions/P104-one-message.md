@@ -3,6 +3,7 @@ topic: P104 הודעה אחת, עיצוב אחד
 related: [[P103-mazaltov-compose]], [[P84-marking]], [[P163-card-editor]]
 ---
 # P104 הודעה אחת, עיצוב אחד — decisions
+Design: [[designs/P104-one-message]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

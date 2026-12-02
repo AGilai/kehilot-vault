@@ -3,6 +3,7 @@ topic: P83 כניסת שבת
 related: [[P94-holiday-sections]], [[P85-home-times]]
 ---
 # P83 כניסת שבת — decisions
+Design: [[designs/P83-candles]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|

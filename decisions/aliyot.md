@@ -3,6 +3,7 @@ topic: עליות לתורה
 related: [[P64-directory]]
 ---
 # עליות לתורה — decisions
+Design: [[designs/aliyot]]
 
 | Date | Decision (owner) | Notes |
 |---|---|---|
