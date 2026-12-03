@@ -14,3 +14,5 @@ Design: [[designs/android-beta]]
 | 2.12 | **Updates apply without waiting for a cold start**: stay on Expo's delivery; our code checks when the app comes back to the screen (checkForUpdateAsync / fetchUpdateAsync) and switches (reloadAsync) at a safe moment — back after >1 min in the background → reload at once; mid-task → a small "גרסה חדשה מוכנה · רענון" line, never interrupting typing. No native change | owner 22:53 "OK"; for 3.12, design first |
 | 2.12 | Phones report their native runtime version too (to tell "stuck on an old build" from "not opened") | proposed with the above; for 3.12 |
 | 2.12 | Tali (G36XG2) is on an old build stuck at 0.1.134 → reinstall from Play (as Eilon did 1.12) | owner to tell her |
+| 3.12 | Password managers: the site's assetlinks grants get_login_creds (1Password on Android didn't offer the saved login in the app) | report via owner 08:45; fix/password-manager-links 2597662d, midday deploy |
+| 3.12 | **iOS: both app↔site links from day one** — password autofill (webcredentials) and universal links — Noam's Codex owns it | owner 08:50; mail 07a8 |
