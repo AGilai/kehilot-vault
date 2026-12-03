@@ -47,6 +47,7 @@ One note per decisions topic, with previews. Frames not tied to a topic: [[desig
 | — | [[designs/aliyot\|עליות לתורה]] | 0 | — |
 | — | [[designs/android-beta\|בטא באנדרואיד]] | 0 | — |
 | — | [[designs/architecture\|ארכיטקטורה ועקרונות]] | 0 | — |
+| P167 | [[designs/P167-users-table\|P167 טבלת המשתמשים: אפליקציה ואתר]] | 1 | 2026-12-03 15:50 |
 | — | [[designs/cards\|כרטיסי ברכה (card sets)]] | 0 | — |
 | — | [[designs/deploys\|פריסות ל-dev]] | 0 | — |
 | — | [[designs/ios\|אייפון ו-TestFlight]] | 0 | — |
