@@ -15,4 +15,6 @@ Implementation and verification plans: `docs/MESSAGE-TEMPLATES.md`, `docs/TEMPLA
 
 ## Roster details · 3.12.2026
 
-Requested: a fill-in detail from the community directory for an eligible א or קבוע family, with one person, a couple or the household name. Use the stored title, and let a designed template's markup apply to the whole name or just the surname. Selection supplies message wording without changing recipients. The peer passed the first client, API and browser checks. The draft awaits alignment with the P166 frame and review fixes for missing surnames and older clients. See [[handoffs/2026-12-03-template-roster-field]]. [PR #27](https://github.com/AGilai/kehilot/pull/27)
+The approved [[decisions/P166-roster-detail]] direction is implemented on `noam/template-roster-field` at `4303f624`, including the three peer review fixes (missing surnames, unsafe old-client editing and actual family surnames). Author picks typing/directory; directory mode fills one person, a recorded couple or family wording. The explicit announcement-family checkbox unifies legacy celebration family details; other fields do not change recipients. Household children are grouped separately; no partner leaves couple disabled; typed fallback stays unlinked. Shared design/card ownership is unchanged.
+
+Current main `f486cdb4` is merged. Cloud TypeScript/client/API/browser checks and peer code/design/copy re-review requested; not merged or deployed yet. See [[handoffs/2026-12-03-template-roster-field]]. [PR #27](https://github.com/AGilai/kehilot/pull/27)
