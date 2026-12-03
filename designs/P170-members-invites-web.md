@@ -18,3 +18,4 @@ Decisions: [[decisions/P170-members-invites-web]] (row 1: the owner's brief, 3.1
 
 ![[designs/img/P170-members-invites-web.jpg]]
 ![[designs/img/P170-members-invites-web-2.jpg]]
+![[designs/img/P170-members-invites-web-3.jpg]]
