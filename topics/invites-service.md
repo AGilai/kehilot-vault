@@ -8,7 +8,7 @@ related: [[P169-invites-flow]], [[P130-invites]], [[P153-community-members]]
 Decisions: [[decisions/P169-invites-flow]] (row 3.12 ~21:10 "restart from A to Z") · earlier: [[decisions/P130-invites]]
 **What:** member management's invitation system as its own server module (`server/cloud/modules/invitations/`) + a typed web
 client (`src/invitations/`), no screens. The designer draws the two views (create, status) on top of it.
-**Status:** built on branch `feat/invites-service` (worktree `~/work/kehilot-wt-invsvc`), not merged, not deployed.
+**Status:** built 3.12 night on branch `feat/invites-service` (worktree `~/work/kehilot-wt-invsvc`), tests green on the runner; not merged, not deployed. Client: `src/modules/invitations/` (model, api, fixture). API.md section "Invites service".
 
 ## Domain
 An **Invitation** is a ledger row the service owns (`K#<k> | IVS#I#<id>`), over a **carrier**: today's `INV#<code>` record. The
@@ -22,7 +22,8 @@ the live app, old links and the install gap (each carrier has a 6-character shor
 | `role` | `member` · `listener` · `tech` (gabbai never: appointment only) |
 | `classification` | **always sent, never a default**: `א` / `קבוע` / `אורח` for a member; `''` only for a listener or tech, and only when sent |
 | `approval` | `shared` only: `gabbai` (each person asks; a gabbai approves) or `direct` |
-| `target` | `{familyId?, pid?, name?}` — no contact (see privacy) |
+| `target` | `{familyId?, pid?}`; an individual also keeps the typed `name` on the row — no contact (see privacy) |
+| `label` | shared links only: the gabbai's own name for it (≤40) |
 | `channel` | last send: `whatsapp` · `email` · `sms` · `copy` |
 | `createdBy`, `createdAt`, `expiresAt`, `uses`, `usesLeft` | as today's carrier (one use for a person, 1–50 for shared) |
 | `groupId` | `family_new`: the adults' invites made with one card share it (the card's `familyId`) |
@@ -54,6 +55,17 @@ classification is copied onto the request and is the approval's default when the
 | `POST …/admin/invitations/{id}/resend {channel}` | same code again (never a second code); 409 `invite_not_live` when used/gone |
 | `POST …/admin/invitations/{id}/extend {days}` | new expiry 1–30 days from now (carrier, marker and short code together) |
 | `DELETE …/admin/invitations/{id}` | revoke (carrier + short code + P145 in-app invite); a legacy code works too |
+| `PUT …/admin/invitations/{id} {classification?, label?}` | change while live; the same code (the carrier changes with it) |
+| `POST …/admin/invitations/check` | dry run before a new card: `possibleDuplicates [{familyId, surname, adults}]` (same phone, or same surname + same adult first name; a surname alone is none). Also returned by `family_new` and a phone individual. Never blocks |
+
+List extras for P170: `?familyId=&pid=` filters, `?q=` (name, code, short code, label), `?expiring=<days>`, `?limit=&cursor=` (`total`, `next`);
+the answer also has `creators {userId: name}` and `persons {familyId: {pid: {id, status, code, inviteCode, expiresAt, classification, channel?}}}`
+(each card person's newest invitation, for the members list's state column). A shared link's detail lists its people
+`responses [{userId, requestId, state, at, hasCard, name?}]`; every list row of a shared link has its `people` counters.
+
+**Sending (P170 Q7): the server sends nothing** — no email, SMS or WhatsApp. P153 email invites never sent mail either (the gabbai's
+mail app does). `sent`/`resend` only record that the client opened WhatsApp/mail/SMS or copied the message. A server-sent email would
+need SES wiring (Terraform) and an owner decision.
 
 Public side — **unchanged routes, so no Terraform and no app change**: resolve = `GET /v1/invite-codes/{short}` / `GET /v1/invites/{code}`;
 accept = `POST /v1/invites/{code}/accept`; sign-up = `POST /v1/auth/code-signup`. They now call lenient module hooks
@@ -72,15 +84,22 @@ name (the existing code-lookup rate limits still apply first).
 
 ## Privacy
 Management only. Logs carry kehila id, kind and counts — never a name, phone, email or code. Phone and email are normalised as today
-(`phones.normalize`, `mail_invites.email_of`) and stored only where today's invites store them (the card's contact; the P153 carrier).
+(`phones.normalize_phone`, `mail_invites.email_of`) and stored only where today's invites store them (the card's contact; the P153 carrier).
 The ledger keeps `target.name` only for listener/tech individuals (as the P153 carrier keeps names). Rows go with the TTL of the carrier + 90 days.
 
 ## Open questions (safest default taken)
 1. Individual by **email** as member: P153 email invite (family made at accept, address-locked) — or a card up front like phone? *Default: P153.*
 2. Listener/tech invites: classification forced to `''` (sent explicitly). Should a listener be invitable as קבוע/אורח? *Default: no.*
 3. `family_card` invites the card's adults one by one (no "whole family" link). *Default: personal only; the old family link stays in the community screen.*
-4. A suspected duplicate on `family_new`/phone individual: the service never blocks or hides; it returns `possibleDuplicates: n` for the screen to show. *Default: count only.*
+4. A suspected duplicate on `family_new`/phone individual: the service never blocks or hides; it returns the list for the screen. Should it also land in the gabbai's "to check" task (P130 owner 20:47)? *Default: the screen shows it; no task yet.*
 5. The community screen's link list doesn't show service links (module boundary); the new status view does. Retire the old list when the screens land?
+6. Should the server send the email itself (SES)? *Default: no; the client opens the gabbai's mail app.*
+7. Shared/listener links have a short code that resolves (`GET /v1/invite-codes`), but code sign-up (`/v1/auth/code-signup`) still takes only personal and email invites: someone on a shared link signs up the ordinary way, then accepts. *Default: as today.*
+
+## Next (not built tonight)
+- P170 (9) one "waiting for you" counter = join requests + accounts without a card + possible duplicates + unclassified families: it reads the
+  community module's data (duplicates, classes), which this module may not import; needs a core read or a hook. Next.
+- A server-sent email (Q6), and the old screens moved onto these routes (then retire `GET …/invites`).
 
 ## Design note (no decisions here)
 The service is a module (imports core only); core gained thin facades (`core.invites`) for the carrier, card, normaliser and accept
