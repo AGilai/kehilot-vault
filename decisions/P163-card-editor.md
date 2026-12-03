@@ -33,3 +33,4 @@ Design: [[designs/P163-card-editor]]
 | 2.12 | Fix: the phone font list must open on screen (it fell below the screen) | owner 20:40 "fonts are not working - dropdown won't open"; 8335590a |
 | 2.12 | **Decorations above/below + on the sides: the side ones are shortened automatically to run between them, never over them** (the print already did; now the card on screen too) | owner 20:45; 0d448849 |
 | 2.12 | **Phase B build approved** (web at phone width: B + B2 + font list + side bands, 0d448849 on :8100) | owner ~21:30 "good", confirmed 22:25 "didn't we approve that?" |
+| 3.12 | **A: a frame equal to an old kind is saved in the old format** (solid 0.45 → thin, solid 1.1 → thick), so not-yet-updated phones still draw it; other frames new format. "Least effort — small group of testers" | owner 09:00 |

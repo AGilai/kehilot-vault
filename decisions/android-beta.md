@@ -16,3 +16,4 @@ Design: [[designs/android-beta]]
 | 2.12 | Tali (G36XG2) is on an old build stuck at 0.1.134 → reinstall from Play (as Eilon did 1.12) | owner to tell her |
 | 3.12 | Password managers: the site's assetlinks grants get_login_creds (1Password on Android didn't offer the saved login in the app) | report via owner 08:45; fix/password-manager-links 2597662d, midday deploy |
 | 3.12 | **iOS: both app↔site links from day one** — password autofill (webcredentials) and universal links — Noam's Codex owns it | owner 08:50; mail 07a8 |
+| 3.12 | **P164 approved with changes**: "stuck" gets its own colour; **no "גרסה חדשה מוכנה" line** — an update applies only via the background: when the app comes back after >1 min away (only the opening screen shows), never while in use; with unsaved text on screen it waits for the next time | owner 09:00; frame https://claude.ai/artifact/Ei2WUom7eGaJzjeVAzPqE8 (to revise) |
