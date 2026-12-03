@@ -35,6 +35,7 @@ One note per decisions topic, with previews. Frames not tied to a topic: [[desig
 | P166 | [[designs/P166-roster-detail\|P166 פרט מהאלפון בתבנית]] | 1 | 2026-12-03 10:18 |
 | P167 | [[designs/P167-users-table\|P167 טבלת המשתמשים: אפליקציה ואתר]] | 1 | 2026-12-03 15:50 |
 | P168 | [[designs/P168-publish-area\|P168 פרסום הודעה: איפה ההודעה תופיע]] | 1 | 2026-12-03 18:15 |
+| P169 | [[designs/P169-invites-flow\|P169 הזמנות: דרך אחת מהמזמין ועד הכרטיס]] | 1 | 2026-12-03 20:40 |
 | P64 | [[designs/P64-directory\|P64 אלפון הקהילה]] | 1 | 2026-11-02 09:17 |
 | P80 | [[designs/P80-schedule-changes\|P80 שינוי זמני בזמני התפילות]] | 1 | 2026-11-06 11:28 |
 | P83 | [[designs/P83-candles\|P83 כניסת שבת]] | 2 | 2026-11-11 16:49 |
