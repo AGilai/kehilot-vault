@@ -16,3 +16,5 @@ Owner request through Noam (3.12): a template detail filled from the community d
 
 ![[designs/img/P166-roster-detail.jpg]]
 ![[designs/img/P166-roster-detail-2.jpg]]
+
+- Artifact: https://claude.ai/artifact/P928AAA1V4fBYm6CoDB7Py
