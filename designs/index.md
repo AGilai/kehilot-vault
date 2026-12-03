@@ -28,7 +28,7 @@ One note per decisions topic, with previews. Frames not tied to a topic: [[desig
 | P161 | [[designs/P161-barmitzvah-card-sets\|P161 כרטיסי בר מצווה]] | 1 | 2026-12-02 12:32 |
 | P162 | [[designs/P162-cards-in-app\|P162 כרטיסים באפליקציה]] | 1 | 2026-12-02 12:57 |
 | P163 | [[designs/P163-card-editor\|P163 card editor (עורך הכרטיס)]] | 3 | 2026-12-02 18:55 |
-| P164 | [[designs/P164-versions\|P164 גרסאות: כמה אחורה, גרסה חדשה מוכנה]] | 1 | 2026-12-03 07:50 |
+| P164 | [[designs/P164-versions\|P164 גרסאות: כמה אחורה, עדכון מהרקע]] | 1 | 2026-12-03 09:20 |
 | P64 | [[designs/P64-directory\|P64 אלפון הקהילה]] | 1 | 2026-11-02 09:17 |
 | P80 | [[designs/P80-schedule-changes\|P80 שינוי זמני בזמני התפילות]] | 1 | 2026-11-06 11:28 |
 | P83 | [[designs/P83-candles\|P83 כניסת שבת]] | 2 | 2026-11-11 16:49 |

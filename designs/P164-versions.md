@@ -1,16 +1,15 @@
 ---
-topic: P164 גרסאות (כמה אחורה, ״גרסה חדשה מוכנה״)
+topic: P164 גרסאות (כמה אחורה, עדכון מהרקע)
 decisions: "[[decisions/P148-owner-app]], [[decisions/android-beta]]"
 ---
-# P164 גרסאות: כמה אחורה, ושורת ״גרסה חדשה מוכנה״ — designs
+# P164 גרסאות: כמה אחורה, ועדכון רק מהרקע — designs
 
-Decisions: [[decisions/P148-owner-app]] (row 2.12: latest version in the top bar, `(−n)` beside each version) · [[decisions/android-beta]] (row 2.12: updates without a cold start, the quiet "גרסה חדשה מוכנה · רענון" line)
+Decisions: [[decisions/P148-owner-app]] (row 2.12: latest version in the top bar, `(−n)` beside each version) · [[decisions/android-beta]] (rows 2.12 + 3.12: updates only via the background, no in-app line)
 
 ## P164-versions
-- Date: 2026-12-03 07:50 (Israel time)
+- Date: 2026-12-03 09:20 (Israel time) · v2 after owner approval 3.12 09:00
 - Artifact: https://claude.ai/artifact/Ei2WUom7eGaJzjeVAzPqE8
 - Source: `~/work/kehilot-drafts/versions/P164-versions.html`
-- Status: proposal, waiting for owner approval
-- Open questions: (1) "stuck" = bold day only, no new colour (recommended); (2) unsaved text: hide the line until sent/left (recommended) vs ask before reload
+- Status: approved 3.12 with changes, applied: "stuck" chip in pomegranate (own colour, bold day kept); no "גרסה חדשה מוכנה" line on any platform; update reloads only on return after >1 min away (web: same on tab visibility, replaces the P147 web strip)
 
 ![[designs/img/P164-versions.jpg]]
