@@ -15,3 +15,5 @@ Owner request 2.12 night: the designed cards also lying down (landscape), and an
 
 ![[designs/img/P165-designed-cards.jpg]]
 ![[designs/img/P165-designed-cards-2.jpg]]
+
+- Artifact: https://claude.ai/artifact/SBQU2kDJff3QHtvYGxqivD
