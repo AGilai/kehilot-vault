@@ -33,3 +33,5 @@ Decisions: [[decisions/P165-designed-cards]] · [[decisions/P161-barmitzvah-card
 ![[designs/img/P165-barmitzvah-set.jpg]]
 ![[designs/img/P165-barmitzvah-set-2.jpg]]
 ![[designs/img/P165-barmitzvah-set-3.jpg]]
+
+- Artifact: https://claude.ai/artifact/ERcTkXWUF8FJwkcj7xiBZH
