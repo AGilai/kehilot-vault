@@ -8,6 +8,7 @@ Decisions: [[decisions/P148-owner-app]] (row 2.12: latest version in the top bar
 
 ## P164-versions
 - Date: 2026-12-03 07:50 (Israel time)
+- Artifact: https://claude.ai/artifact/Ei2WUom7eGaJzjeVAzPqE8
 - Source: `~/work/kehilot-drafts/versions/P164-versions.html`
 - Status: proposal, waiting for owner approval
 - Open questions: (1) "stuck" = bold day only, no new colour (recommended); (2) unsaved text: hide the line until sent/left (recommended) vs ask before reload
