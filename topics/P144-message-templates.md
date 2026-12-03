@@ -12,3 +12,7 @@ Reusable personal and community message templates. A template can be text or a d
 - **Draft as of 3.12.2026** — Categories and formatting follow-up at `6613cee3`: reuse the shared marking hook and controls, make Back or Close exit marking while keeping the draft, and report radio and checkbox state on web. A member can save an authorized design as a private template in a different category while keeping the protected style and size. A manager's untouched default design follows the new category. Customized looks are kept. Cloud client, template API and fixture browser checks are pending. [PR #26](https://github.com/AGilai/kehilot/pull/26)
 
 Implementation and verification plans: `docs/MESSAGE-TEMPLATES.md`, `docs/TEMPLATE-WORD-FORMATTING.md` and `docs/TEMPLATE-CATEGORY.md` in the app repo. See [[handoffs/2026-12-03-noam-template-and-ios]] for review and release status.
+
+## Roster details · 3.12.2026
+
+Requested: a fill-in detail from the community directory for an eligible א or קבוע family, with one person, a couple or the household name. Use the stored title, and let a designed template's markup apply to the whole name or just the surname. Selection supplies message wording without changing recipients. A draft based on `13bd3f6c` is available for design, copy and cloud verification. See [[handoffs/2026-12-03-template-roster-field]]. [PR #27](https://github.com/AGilai/kehilot/pull/27)
