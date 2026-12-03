@@ -27,3 +27,5 @@ Decisions: [[decisions/P165-designed-cards]] · [[decisions/P161-barmitzvah-card
 - Not checked: print on paper, black-and-white versions (assessed by eye only), colour-swap variants, real landscape art (thumbnails are quick crops).
 
 ![[designs/img/P165-illustration-concepts.jpg]]
+
+- Artifact: https://claude.ai/artifact/Y49qTpDkzqcDFbhiwK6iJU
