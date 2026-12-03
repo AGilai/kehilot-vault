@@ -31,6 +31,7 @@ One note per decisions topic, with previews. Frames not tied to a topic: [[desig
 | P164 | [[designs/P164-versions\|P164 גרסאות: כמה אחורה, עדכון מהרקע]] | 1 | 2026-12-03 09:20 |
 | P165 | [[designs/P165-designed-cards\|P165 כרטיסים מעוצבים — סגנונות ועורך]] | 1 | 2026-12-03 09:10 |
 | P165 | [[designs/P165-illustration-concepts\|P165 סבב קונספט לאיורים]] | 1 | 2026-12-03 10:30 |
+| P165 | [[designs/P165-barmitzvah-set\|P165 כרטיסי בר מצווה — הסט המלא]] | 1 | 2026-12-03 11:05 |
 | P166 | [[designs/P166-roster-detail\|P166 פרט מהאלפון בתבנית]] | 1 | 2026-12-03 10:18 |
 | P64 | [[designs/P64-directory\|P64 אלפון הקהילה]] | 1 | 2026-11-02 09:17 |
 | P80 | [[designs/P80-schedule-changes\|P80 שינוי זמני בזמני התפילות]] | 1 | 2026-11-06 11:28 |
