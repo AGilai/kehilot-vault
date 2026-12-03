@@ -8,7 +8,7 @@ related: [[P169-invites-flow]], [[P130-invites]], [[P153-community-members]]
 Decisions: [[decisions/P169-invites-flow]] (row 3.12 ~21:10 "restart from A to Z") · earlier: [[decisions/P130-invites]]
 **What:** member management's invitation system as its own server module (`server/cloud/modules/invitations/`) + a typed web
 client (`src/invitations/`), no screens. The designer draws the two views (create, status) on top of it.
-**Status:** built 3.12 night on branch `feat/invites-service` (worktree `~/work/kehilot-wt-invsvc`), tests green on the runner; not merged, not deployed. Client: `src/modules/invitations/` (model, api, fixture). API.md section "Invites service".
+**Status:** built 3.12 night on branch `feat/invites-service` (worktree `~/work/kehilot-wt-invsvc`), tests green on the runner; not merged, not deployed. Client: `src/invitations/` (model, api, fixture; not a UI module, so outside src/modules). API.md section "Invites service".
 
 ## Domain
 An **Invitation** is a ledger row the service owns (`K#<k> | IVS#I#<id>`), over a **carrier**: today's `INV#<code>` record. The
