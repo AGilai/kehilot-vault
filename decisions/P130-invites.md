@@ -9,3 +9,4 @@ Design: [[designs/P130-invites]]
 |---|---|---|
 | 27.11 | Priority 1 next week: simplify joining - people keep registering without the code | package P139 + code sign-in + SES + App Links |
 | 29.11 | Invite someone already in the app: notification + Home card "community X invites you - approve", no code | request |
+| 3.12 | **An account without a card can be adopted as a new card:** next to "חיבור לכרטיס", an action that creates the family card from the account's own details (editable name) and attaches it; the picker offers it too. The members screen on PC no longer stretches across the whole width | owner 20:23 (SCR) |
