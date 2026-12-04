@@ -23,6 +23,7 @@ Map of every topic. Live status: [[board]]. Rules for sessions: README. Team rul
 - [[P104-one-message]] — P104 הודעה אחת, עיצוב אחד
 - [[P84-marking]] — P84 עורך תיבה וסימון מילים
 - [[P144-message-templates]] — P144 תבניות הודעה
+- [[P144-template-input-spaces]] — Saved-template Space typing bug (PR28)
 - [[P83-sheet-layout]] — P83 סידור הגיליון השבועי
 - [[P98-attachments]] — P98 קבצים מצורפים
 - [[P118-condolence-cards]] — P118 השתתפות בצער בכרטיסים
