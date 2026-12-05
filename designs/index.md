@@ -38,7 +38,7 @@ One note per decisions topic, with previews. Frames not tied to a topic: [[desig
 | P169 | [[designs/P169-invites-flow\|P169 הזמנות: דרך אחת מהמזמין ועד הכרטיס]] | 1 | 2026-12-03 21:25 |
 | P170 | [[designs/P170-members-invites-web\|P170 חברים והזמנות במחשב]] | 1 | 2026-12-03 22:00 |
 | P173 | [[designs/P173-daf-yomi\|P173 דף יומי בזמני היום]] | 3 | 2026-12-05 21:26 |
-| P174 | [[designs/P174-replies-to-me\|P174 תשובות להודעה: ללא / פרטיות / לכולם]] | 4 | 2026-12-05 21:50 |
+| P174 | [[designs/P174-replies-to-me\|P174 תשובות להודעה: ללא / פרטיות / לכולם]] | 4 | 2026-12-05 21:58 |
 | P64 | [[designs/P64-directory\|P64 אלפון הקהילה]] | 1 | 2026-11-02 09:17 |
 | P80 | [[designs/P80-schedule-changes\|P80 שינוי זמני בזמני התפילות]] | 1 | 2026-11-06 11:28 |
 | P83 | [[designs/P83-candles\|P83 כניסת שבת]] | 2 | 2026-11-11 16:49 |
