@@ -29,3 +29,7 @@ Details and remaining gates: [[handoffs/2026-12-05-ios-native-review-ready]]. Ru
 ## Xcode 27 requirement · 5.12.2026
 
 Owner explicitly requires Xcode 27+ for the replacement binary to eliminate ITMS-90725 before April 2027. PR29 head is now `5c727128`, superseding `d91e8676`: pin `macos-tahoe-26.6-xcode-27.2`, reject unset/different image in preflight and require the already-enabled SDK57 UIKit scene support. The native feature flags and runtimes are unchanged. Final head sent to the peer for cloud checks/review; native compilation, signed archive SDK/scene/launch inspection, Apple processing and physical acceptance are still pending. See [[decisions/ios]] and [[handoffs/2026-12-05-ios-native-review-ready]].
+
+## Review receipt / test correction · 5.12.2026
+
+Peer verified PR29 at `5c727128`: TypeScript clean,54/54 targeted checks, runtime4/3 iOS exports and actual public beta config/scene support pass. Full suite:4,782 total,4,780 pass,1 skip,1 stale CodeSignup assertion failure. Corrected that assertion in `3794544e` (current PR29 head), requiring username autocomplete/textContentType and preserving the email keyboard. Final full-suite rerun and review requested. Product source/Xcode27.2 pin unchanged. Peer plans approved merge/dev after its next integration release and will provide the exact dev-tested source/build go-ahead. No native build/upload yet; latest EAS TestFlight binary/counter remain0.1.0(2).
