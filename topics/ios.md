@@ -17,3 +17,11 @@ Merged [PR #25](https://github.com/AGilai/kehilot/pull/25) at `c6b80a50` adds we
 Cloud verification and review come first, followed by the deployed website association, a signed TestFlight build from the tested dev source, and checks on an iPhone. The 0.1.161 iOS OTA was published for runtime 3 and predates this draft. See [[handoffs/2026-12-03-noam-template-and-ios]] and [the TestFlight plan](https://github.com/AGilai/kehilot/blob/noam/ios-associated-domains/docs/IOS-TESTFLIGHT.md).
 
 **0.1.162 update** — The change is on dev and iOS OTA bundles were published for runtimes 3 and 4. The new native TestFlight build has not been published. Mount the community link router on iOS and finish the association follow-ups before queuing it. [Release run](https://github.com/AGilai/kehilot/actions/runs/47071892972)
+
+## Replacement beta preparation · 5.12.2026
+
+[PR29](https://github.com/AGilai/kehilot/pull/29), `noam/ios-native-review-ready` at `d91e8676`, completes PR25's native router mount, AASA reserved/static/print exclusions, password-associated email username hints and both-runtime rollback follow-ups. Based on main `887e000a`, preserving current invitation/header/compose work. Cloud typecheck/full client/config/export and peer review requested; physical links/AutoFill acceptance remains pending.
+
+The owner reports 0.1.0 (2) waiting for review and found Remove from Review. Keep that submission and tester groups intact while a replacement is prepared. EAS already uses a remote, automatically incremented Apple build number; no Xcode counter edit is needed. No native build or upload has been queued for this replacement. After cloud checks, approval, merge and tested dev release, Noam's lane queues EAS, records exact source/build UUID, then submits that exact finished build. Only after Apple processing should the owner withdraw the old beta submission and submit the replacement. No claim that restarting review accelerates Apple.
+
+Details and remaining gates: [[handoffs/2026-12-05-ios-native-review-ready]]. Runtime 4 native entitlements and legacy-runtime 3 OTA delivery remain separate; background removal push is unchanged.
