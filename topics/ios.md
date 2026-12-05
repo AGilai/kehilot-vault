@@ -25,3 +25,7 @@ Cloud verification and review come first, followed by the deployed website assoc
 The owner reports 0.1.0 (2) waiting for review and found Remove from Review. Keep that submission and tester groups intact while a replacement is prepared. EAS already uses a remote, automatically incremented Apple build number; no Xcode counter edit is needed. No native build or upload has been queued for this replacement. After cloud checks, approval, merge and tested dev release, Noam's lane queues EAS, records exact source/build UUID, then submits that exact finished build. Only after Apple processing should the owner withdraw the old beta submission and submit the replacement. No claim that restarting review accelerates Apple.
 
 Details and remaining gates: [[handoffs/2026-12-05-ios-native-review-ready]]. Runtime 4 native entitlements and legacy-runtime 3 OTA delivery remain separate; background removal push is unchanged.
+
+## Xcode 27 requirement · 5.12.2026
+
+Owner explicitly requires Xcode 27+ for the replacement binary to eliminate ITMS-90725 before April 2027. PR29 head is now `5c727128`, superseding `d91e8676`: pin `macos-tahoe-26.6-xcode-27.2`, reject unset/different image in preflight and require the already-enabled SDK57 UIKit scene support. The native feature flags and runtimes are unchanged. Final head sent to the peer for cloud checks/review; native compilation, signed archive SDK/scene/launch inspection, Apple processing and physical acceptance are still pending. See [[decisions/ios]] and [[handoffs/2026-12-05-ios-native-review-ready]].
