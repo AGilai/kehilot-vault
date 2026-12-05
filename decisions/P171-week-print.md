@@ -10,3 +10,4 @@ related: [[P108-one-print]], [[P100]]
 | 5.12 | **No weekly sheet = no "זמנים משוערים":** a community whose gabbai never publishes a weekly sheet prints the Shabbat without the estimated tag | owner ~20:15, P171 Q3 |
 | 5.12 | **"Uses the sheet" = published a weekly sheet in any of the last 4 weeks**; otherwise no estimated tag and the regular week. **Published** = the gabbai's publish of the coming Shabbat's sheet (SHEETWK publishedAt) | owner ~20:25 |
 | 5.12 | **Bottom zmanim table after publish: the 7 days on the page** (Friday + Shabbat, then Sun–Thu of next week, a rule between the weeks) | owner ~20:25 ("bottom table 7 days", read as the recommended option) — frame approved with these answers; build starts |
+| 5.12 | **After publish, Friday prints in full in the Shabbat box (not folded)** — its weekdays are not on the page; build approved, merge + deploy | owner ~20:45 |
