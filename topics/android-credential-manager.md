@@ -6,9 +6,43 @@ group: Platform & deploy
 
 Decisions: [[decisions/android-login]] (owner 6.12 ~11:05: approved, needs a new native build)
 **What:** on Android, sign-in offers the saved password in the system bottom sheet (`getCredential` + `GetPasswordOption`), and after a successful sign-in the app offers to save it (`CreatePasswordRequest`). The app declares its link to `kehilot.meyodea.com` in its manifest, so providers can file the login under the website and the app together instead of an `androidapp://` URI only.
-**Status (6.12):** research and plan only. No package installed, nothing built. Scratch worktree `/home/ubuntu/work/kehilot-wt-credman` (branch `feat/android-credential-manager` from `origin/main` a4c17b1c), for reading only.
+**Status (6.12, midday):** plan adopted with a spike first (see decisions). Pushed, not merged, nothing built or published:
+- `fix/native-hash-modules` (bbc47dca): `nativeHash()` and `tools/native_key.mjs` now hash `modules/**` (build output left out); with no modules both keys are unchanged (test APK key still `6-1ce09a79fb4b8035`). Merge on its own.
+- `ci/android-compile-check` (be459451): `.github/workflows/android-compile.yml`, a by-hand compile of any ref (prebuild + `assembleDebug`, arm64). It signs, releases, publishes and uploads nothing, and costs about 15–25 billed minutes. It is only dispatchable once on `main`.
+- `feat/android-credential-manager` (86a66b3d, on top of bbc47dca): the spike, described below. Runner: typecheck clean, 4,829 tests, 0 failing.
 **Scope:** Android only. iOS (AutoFill + `webcredentials:`, PR29, iOS runtime 4) and web stay as they are.
 **Related:** [[android-beta]] · [[ios]] · [[deploys]]
+
+## Spike as built (feat/android-credential-manager, 6.12)
+
+- `modules/kehilot-credentials/`: `expo-module.config.json` (android only; iOS autolinking does not list it, checked), `android/build.gradle` (`androidx.credentials` + `credentials-play-services-auth` 1.6.0, consumer ProGuard rule), `KehilotCredentialsModule.kt` (`savePassword` → saved / cancelled / unavailable, `getPassword` → { id, password } or null, `cancelAutofill`; one retry on "interrupted"; never throws to JS), `app.plugin.js` (manifest `asset_statements` meta-data + string → the site's assetlinks.json; checked with a local `expo prebuild`: both land in the generated manifest and strings.xml), `index.ts` (types only).
+- `src/auth/credentialSave.ts` `offerSave()`: Android with the module only, otherwise a no-op (web, iOS, fixtures, Android runtime ≤6, a username instead of an address). The autofill session is cancelled first, then the save sheet. After "not now", that address stays quiet for 30 days. "Unavailable" means no more tries this app session. The password is never stored.
+- `SignIn.tsx`: `void offerSave(email, password, { fixtures })` right after a successful typed sign-in. No other screen (CodeSignup, ChangePassword) and no `getPassword` sheet yet; those wait for the phone result.
+- Android runtime **7** (`KEHILOT_ANDROID_RUNTIME=5|6` for legacy OTAs); top-level 3 and iOS 4 unchanged; `tests/nativeRuntime.json` = 3 / 7 / `432fcfc92394895e`. promote-beta also publishes for runtime 6; android-test also triggers on `modules/**`; `.gitignore` keeps `modules/*/android/`.
+- Checked here: runner suite, Android JS export (Metro resolves the module path; the bundle carries it). **Not checked: the Kotlin compile** (no Android SDK on the dev box; 1.8 GB disk left). Use android-compile on the branch once it is on main.
+- **Merge timing:** merging the spike into `main` makes android-test build and release a runtime-7 test APK. The owner's runtime-6 test APK then gets no new test-channel OTAs until he installs it. So merge after the compile check and when the owner is back, not during the trip.
+
+## Phone check script (when the owner is back)
+
+Build the phone runs on: the check needs the **site link**, so it must be a package that is in `assetlinks.json`:
+- either **(A)** the Play internal track: play-beta from the spike's dev commit, internal testers only (owner), never closed;
+- or **(B)** the test APK, after adding `com.kehilot.app.test` and the CI test key's SHA-256 to `public/.well-known/assetlinks.json` and a web deploy.
+
+(B) is cheaper and keeps Play untouched. Either one is the owner's call.
+
+Invented account on dev only (e.g. a fresh `qa-credman-…@` address), never a real member.
+
+On the Samsung (Android 15/16), Settings › Passwords, passkeys & autofill: note the preferred service and which providers are on. Then for each of **Google Password Manager**, **Bitwarden**, **1Password** (one at a time as the preferred service; delete any Kehilot entry first):
+1. Kehilot: sign out → sign in by typing the address and password.
+   Expect **one** save sheet from Android (nothing from the autofill service after it). Choose save.
+2. Open the manager's new entry. **Write down exactly what it shows:** the website `kehilot.meyodea.com` (and its icon), the app name, or an `androidapp://com.kehilot.app…` URI only. A screenshot of the entry's detail page is best. **This is the go / no-go for the rest of the work.**
+3. Chrome on the phone → `https://kehilot.meyodea.com` → sign-in: is the login offered?
+4. Kehilot: sign out → sign in by typing again → tap "not now" on the sheet → sign out → sign in again: **no** sheet this time (30 days quiet for that address).
+5. Keyboard autofill: on the sign-in fields, the manager's suggestion still appears and fills.
+
+Report per manager: the step 2 result (with the screenshot), and whether there was ever a second save prompt.
+- If Bitwarden and 1Password record the site: go on with the full flow (§3: the `getPassword` sheet on sign-in, CodeSignup / ChangePassword saves), and then release through play-beta.
+- If they record `androidapp://` only: back to the owner with the GPM result, before any more work.
 
 ## 1. What there is today (main a4c17b1c)
 
