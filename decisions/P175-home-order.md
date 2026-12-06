@@ -8,3 +8,4 @@
 | 6.12 | **Copy approved (copy editor + CTO, delegated 6.12):** the name is "סדר הכרטיסים בבית" (link "שינוי סדר הכרטיסים"), not "סידור הבית", because "סידור" reads as a prayer book in a shul app; reset "חזרה לסדר הרגיל" (its own key) | CTO, delegated 6.12 |
 | 6.12 | **Shipped as 0.1.179 (3f056f66), QA 26/26 on both Neria; not tried on a device yet** | CTO |
 | 6.12 | **Special sections are their own cards (owner ~12:40, משפחת גילאי: "why is הטיול not a section I can drag"):** every active special section that shows as its own card (not one replacing the Shabbat card) gets its own row in the order, named by its title, kept by its id; it starts where it shows today. Blocks that are empty in this community (e.g. זמני התפילות where there is no prayer schedule) are not listed. Reverses the CTO's draft-1 choice of 4 fixed blocks only | owner |
+| 6.12 | **Specials as own cards shipped as 0.1.180 (ddb3358c), QA 26/26; not tried on real Gilai data or a device** | CTO |
