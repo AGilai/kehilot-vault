@@ -33,3 +33,7 @@ Owner explicitly requires Xcode 27+ for the replacement binary to eliminate ITMS
 ## Review receipt / test correction · 5.12.2026
 
 Peer verified PR29 at `5c727128`: TypeScript clean,54/54 targeted checks, runtime4/3 iOS exports and actual public beta config/scene support pass. Full suite:4,782 total,4,780 pass,1 skip,1 stale CodeSignup assertion failure. Corrected that assertion in `3794544e` (current PR29 head), requiring username autocomplete/textContentType and preserving the email keyboard. Final full-suite rerun and review requested. Product source/Xcode27.2 pin unchanged. Peer plans approved merge/dev after its next integration release and will provide the exact dev-tested source/build go-ahead. No native build/upload yet; latest EAS TestFlight binary/counter remain0.1.0(2).
+
+## Replacement beta · 6.12.2026
+
+PR #29 is merged. The peer approved release 0.1.177 (`ef48b430`), which is on dev and published OTA for iOS runtimes 4 and 3. Expo regenerated the App Store profile after Associated Domains was enabled and built 0.1.0 (4) with Xcode 27.2 and the iOS 27.2 SDK. Signed runtime 4, launch configuration, and domain entitlement verified. See [[handoffs/2026-12-06-ios-testflight-release-177]] for the release and Apple receipts.
