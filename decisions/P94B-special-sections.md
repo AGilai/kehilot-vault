@@ -1,1 +1,1 @@
-| 6.12 | **Trip day 1 changed in משפחת גילאי (owner ~12:00):** 11:50 ארוחה בבוצר (עד 12:30); נסיעה לאילת 12:30; הגעה ~14:30 (CTO moved arrival by the same 75 min). Saved by script, no push sent | owner |
+| 6.12 | **Trip day 1 changed in משפחת גילאי (owner ~12:00):** 11:50 ארוחת בוצר (בוקר+צהריים) (עד 12:30); נסיעה לאילת 12:30; הגעה ~14:30 (CTO moved arrival by the same 75 min). Saved by script, no push sent | owner |
