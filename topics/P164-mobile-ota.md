@@ -4,7 +4,7 @@ decisions: "[[decisions/android-beta]]"
 ---
 # In-app mobile OTA updates
 
-P164 brought Expo downloads and app reloads into the mobile foreground-return flow. Noam's 9 December change asks for an explicit **Update now** choice in the iPhone and Android apps. The new prompt offers a compatible release as soon as Expo reports it. It checks on launch, on coming back to the app, and periodically while in use. **Later** dismisses that release's prompt for the current session.
+P164 brought Expo downloads and app reloads into the mobile foreground-return flow. Noam's 9 December change asks for an explicit **Update** choice in the iPhone and Android apps. Asaf confirmed the explicit prompt on 9 December. It offers a compatible release as soon as Expo reports it. It checks on launch, on coming back to the app, and periodically while in use. **Not now** dismisses that release's prompt for the current session.
 
 The shared unsaved-changes registry delays the prompt and is checked again immediately before restart. Downloads and errors can be retried. The existing Update from Store and web visibility behavior are separate. All Expo channels, native runtimes, and tenant permissions are inherited from the installed app.
 
