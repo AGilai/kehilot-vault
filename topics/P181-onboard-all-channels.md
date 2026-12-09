@@ -38,3 +38,6 @@ Owner (9.12, after a talk with Noam): a קבוע who onboards gets every capabil
 ## Owner idea (9.12 eve): distribution lists (קהלים)
 Owner: seats, the menu entry, event forms and מי שברך each get a distribution list, like a message; a list = men / women / all / members / דור ב׳ / ... (so a community that wants קבוע in seats can add them).
 CTO proposal (not yet decided): one list concept (group: all/חברים/קבוע/אורח/דור ב׳ × gender: all/men/women, + custom names), computed from data; every feature's "for whom" uses the one picker; defaults = today's behaviour; server enforces. Preconditions: דור ב׳ linked to the family card (part 1); unclassified families counted. Order: lists + channels → מי שברך/seats/forms → דור ב׳ link + list.
+
+## Built and deployed (9.12 night, dev 0.1.196)
+Channel populations live on dev (merge of feat/p181-channel-populations; QA 26/26). Unmigrated channels behave as before. Dry run of tools/p181_migrate_channels.py on dev: 12 communities, 16 channels, 14 to migrate, 43 popClass stamps. נריה and נריה טסט: announcements receivers unchanged (10→10, 5→5), publishers management. Drops only in test communities: קהילת הדגמה "צעירי הקהילה" 2→0, Smoke chats 9→0 (unclassified). --apply waits for the owner.
