@@ -33,3 +33,4 @@ Design: [[designs/P170-members-invites-web]] · functions: [[topics/invites-serv
 | 9.12 | **Owner approved P179c** (the action box above the tabs, invite approvals in it, no numbers on the tabs) **and P180** (אתר chip / no-app icon on the stats page and חברים חדש; the download page). | owner |
 | 9.12 | **Owner: the website opens on a PC only.** A link opened on a PC (when we can tell) opens the site; on a phone, every address — old or new host — shows the download page with "מעוניין/ת". Go ahead with the move to the new host. | owner |
 | 9.12 | Owner: the website address is **web.kehilot.meyodea.com** ("good for now"); kehilot.meyodea.com on a PC forwards to the same path there. | owner |
+| 9.12 | Owner: start the website switch now (no wait to tell צבי/משה first). CTO runs the 4 staged applies (CORS+auth → deploy → name/cert → router switch), smoke after each. | owner |
