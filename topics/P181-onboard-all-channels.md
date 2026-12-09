@@ -34,3 +34,7 @@ Owner (9.12, after a talk with Noam): a קבוע who onboards gets every capabil
 ## Part 2 findings (9.12): channels
 - Built: per channel who receives (כל הקהילה / גברים / נשים / רשימה, listeners read toggle), colour, chat; badge in feed and message page; channel filter chips; per-channel mute.
 - Gaps: who publishes is only management / management + members with the global "הרשאת שליחה" (no "all members", no per-channel publishers); badge and filter hidden while a community has one channel; uncoloured channel shows only a muted name; push doesn't name the channel; compose defaults to the first channel. 2.11 "device follow channels" never built; "drop listeners" not done (now needed for דור ב׳).
+
+## Owner idea (9.12 eve): distribution lists (קהלים)
+Owner: seats, the menu entry, event forms and מי שברך each get a distribution list, like a message; a list = men / women / all / members / דור ב׳ / ... (so a community that wants קבוע in seats can add them).
+CTO proposal (not yet decided): one list concept (group: all/חברים/קבוע/אורח/דור ב׳ × gender: all/men/women, + custom names), computed from data; every feature's "for whom" uses the one picker; defaults = today's behaviour; server enforces. Preconditions: דור ב׳ linked to the family card (part 1); unclassified families counted. Order: lists + channels → מי שברך/seats/forms → דור ב׳ link + list.
