@@ -25,3 +25,12 @@ Owner (9.12, after a talk with Noam): a קבוע who onboards gets every capabil
 ## Owner split (9.12 evening)
 1. **What a קבוע and a דור ב׳ can do** — capabilities only; communication left out: for now every message is public.
 2. **Channels** — back to channel management as built: per channel who receives and who may publish; a message arrives with its channel's badge; the feed can filter by channel.
+
+## Part 1 findings (9.12): קבוע and דור ב׳
+- קבוע = a family card claimed by self/spouse → role member → everything a חבר has. No gap, provided the gabbai invites by the family card.
+- דור ב׳ = only a general link → listener, with NO link to the family card (no familyId, the child figure never gets a userId). As a listener he can't: מי שברך / heart / tree (wanted), and also can't: private reply or blessing, join a simcha/condolence, see celebration/condolence by default, own family's seats, event forms, date reminders, directory/phone list, invite, shiurim mark.
+- No case of a shown button that the server refuses.
+
+## Part 2 findings (9.12): channels
+- Built: per channel who receives (כל הקהילה / גברים / נשים / רשימה, listeners read toggle), colour, chat; badge in feed and message page; channel filter chips; per-channel mute.
+- Gaps: who publishes is only management / management + members with the global "הרשאת שליחה" (no "all members", no per-channel publishers); badge and filter hidden while a community has one channel; uncoloured channel shows only a muted name; push doesn't name the channel; compose defaults to the first channel. 2.11 "device follow channels" never built; "drop listeners" not done (now needed for דור ב׳).
