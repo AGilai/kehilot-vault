@@ -16,6 +16,10 @@ Decisions: [[decisions/P148-owner-app]] (row 2.12: latest version in the top bar
 
 ## In-app mobile OTA prompt (proposed 9 December)
 
-Noam requested an explicit **עדכון עכשיו** action for both mobile apps. This preview uses the app's actual sheet component with simulated Expo state. Pending designer, copy, and Asaf review. See [[topics/P164-mobile-ota]] and [Kehilot PR #35](https://github.com/AGilai/kehilot/pull/35).
+Asaf approved the explicit mobile prompt on 9 December. These phone-size previews use the app's sheet component with simulated Expo state. Visual approval and code review are pending. See [[topics/P164-mobile-ota]] and [Kehilot PR #35](https://github.com/AGilai/kehilot/pull/35).
 
 ![[designs/img/P164-mobile-ota-he.png]]
+
+![[designs/img/P164-mobile-ota-he-working.png]]
+
+![[designs/img/P164-mobile-ota-he-failed.png]]
