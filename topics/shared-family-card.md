@@ -1,7 +1,7 @@
 ---
 topic: Shared family card (one card per family, shared by all its communities)
 related: [[decisions/architecture]], [[decisions/tree-names]], [[decisions/P153-community-members]], [[decisions/P170-members-invites-web]], [[decisions/P107-tree-life-status]]
-status: DESIGN for owner review 8.12, revised after QA (§8).  Review page: https://claude.ai/artifact/EHCQum8e88ains8YvQaWA7. Nothing built. Architect (Opus) + QA 7.12; QA plan: [[topics/shared-family-card-qa]]
+status: SUPERSEDED 9.12 by linked copies (topics/linked-family-copies.md). Kept for reference.  Review page: https://claude.ai/artifact/EHCQum8e88ains8YvQaWA7. Nothing built. Architect (Opus) + QA 7.12; QA plan: [[topics/shared-family-card-qa]]
 ---
 # Shared family card — design
 
