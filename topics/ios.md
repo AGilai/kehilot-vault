@@ -6,7 +6,7 @@ group: Platform & deploy
 
 Decisions: [[ios]] (decisions/ios)
 **What:** iPhone beta through TestFlight; the iOS lane is Noam's (Apple developer account is his).
-**Status:** TestFlight PRs reviewed under the usual gate; iPhone A4 print and compose-resize fixes in docs.
+**Status:** Apple approved native TestFlight **0.1.0 (4)**, built from dev release **177** at `ef48b430`. Runtime 4 receives newer OTA releases on `beta`. See [[handoffs/2026-12-09-ios-testflight-baseline]] for the comparison baseline and release checks.
 **Links:** doc `docs/IOS-TESTFLIGHT.md` · doc `docs/IOS-UPDATES.md` · doc `docs/IOS-PHOTO-PICKER.md` · doc `docs/IOS-COMPOSE-RESIZE.md`
 **Related:** [[android-beta]] · [[deploys]]
 
@@ -37,3 +37,7 @@ Peer verified PR29 at `5c727128`: TypeScript clean,54/54 targeted checks, runtim
 ## Replacement beta · 6.12.2026
 
 PR #29 is merged. The peer approved release 0.1.177 (`ef48b430`), which is on dev and published OTA for iOS runtimes 4 and 3. Expo regenerated the App Store profile after Associated Domains was enabled and built 0.1.0 (4) with Xcode 27.2 and the iOS 27.2 SDK. Signed runtime 4, launch configuration, and domain entitlement verified. See [[handoffs/2026-12-06-ios-testflight-release-177]] for the release and Apple receipts.
+
+## Approved TestFlight baseline · 9.12.2026
+
+The build uploaded Sunday, 6 December, is **0.1.0 (4)**. App Store Connect confirmed **Approved** and **In Beta Testing** on 9 December. Use its full source commit and runtime in [[handoffs/2026-12-09-ios-testflight-baseline]] when evaluating the next binary. Beta OTA release 190 was published for iOS runtimes 4 and 3 on 9 December. [Apple status receipt](https://github.com/AGilai/kehilot/actions/runs/48269875052) · [OTA receipt](https://github.com/AGilai/kehilot/actions/runs/48265657776)
