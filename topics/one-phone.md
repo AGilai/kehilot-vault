@@ -1,7 +1,7 @@
 ---
 topic: One phone per person (owner 9.12)
 related: [[decisions/architecture]], [[topics/linked-family-copies]]
-status: audit 9.12 (read-only, main 3ebf1aca); fix being built (fix/one-phone)
+status: shipped dev 0.1.190 (2b709b7a) 9.12; not checked on a device
 ---
 # One phone per person
 
