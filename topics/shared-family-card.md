@@ -1,7 +1,7 @@
 ---
 topic: Shared family card (one card per family, shared by all its communities)
 related: [[decisions/architecture]], [[decisions/tree-names]], [[decisions/P153-community-members]], [[decisions/P170-members-invites-web]], [[decisions/P107-tree-life-status]]
-status: DESIGN for owner review 8.12. Nothing built. Architect (Opus) 7.12; QA plan: [[topics/shared-family-card-qa]]
+status: DESIGN for owner review 8.12, revised after QA (§8).  Review page: https://claude.ai/artifact/EHCQum8e88ains8YvQaWA7. Nothing built. Architect (Opus) + QA 7.12; QA plan: [[topics/shared-family-card-qa]]
 ---
 # Shared family card — design
 
@@ -237,3 +237,47 @@ Other risks: a wrong low-confidence match (never merged automatically; report re
 Main schedule risk: matching figures across copies. Run the read-only report first to measure it.
 
 Critical files: server/cloud/repo_families.py, repo_family_admin.py, repo_members.py, core/families.py, tree_rules.py, people_view.py, modules/aliyot/roster.py; tools/left_tag_check.py (pattern).
+
+---
+
+## 8. Design changes after QA review (7.12)
+
+QA review: [[topics/shared-family-card-qa]] (7 blockers, 11 should, 6 nits). Architect's answers below. **The key change is to D9:** ids stay local to each community. The card has its own ids; each community's link maps them (`pidMap`, `idMap`), and the facade translates on every read and write. Every consumer keeps seeing today's ids, so no stored reference is rewritten. This resolves most of B1, B2, B3 and B7.
+
+### 8a. Blockers
+
+| Finding | Change | Effort |
+|---|---|---|
+| B1 alias cap (20) drops pids | Aliases move off the card to the link: `pidMap {cardPid: localPid}` + `pidAliases {localPid: [...]}`, no cap, nothing dropped. Test: every referenced pid remains in the link maps after any merge; `card_check` counts dangling refs per kind = 0. | +0.5 d |
+| B2 consumers read raw pid/familyId | No consumer changes: the facade (`core/cards.py`) returns local `pid`, in-tree `id` and `familyId`. New figures after cut-over get local = card ids. The consumer list becomes a test inventory (0 dangling before and after, per consumer). | net 0 |
+| B3 pids not unique after split/fork | A pid is unique within a community and resolved only through that community's link, never globally. Fork copies the card; split moves the map entries so the son's local pid doesn't change. Reconcile/card_check: no duplicate local pid in a community. | +0.5 d |
+| B4 old clients | (a) one integer `version = card.version + link.version`; mismatch → 409; new clients may send both parts. (b) `cards.split_payload` on every tree PUT/import: community fields go to the caller's link only if a gabbai, never to the card; colliding client ids get new card ids. (c) 409 body = the family as the caller's community sees it. Old-shape payload tested for every write path. | +2 d |
+| B5 flag + freeze not atomic | One stored switch `SYS#CARDS \| STATE` (off/freeze/on), consistent read, ≤ 5 s cache, one guard `repo._family_write_guard()` for API, workers, hooks, importer, tools and the migration. Sequence: freeze → wait 10 s → quiet 60 s → snapshot → apply → card_check → on. | +1 d |
+| B6 rollback exactness / 400 KB | Backup in a sibling item `K#k \| LEGACY#F#<id>` (split above 380 KB; never `F#` prefix). Rollback writes F# from what the facade served (defined for new families too). `--rollback --verify` classes: untouched = byte-equal; merge fill-ins = listed by (pid, field); edited after apply = listed against the edit audit. Tested right after apply and after a day of scripted writes. | +1.5 d |
+| B7 facade leaks other communities | New D11: one output whitelist per audience (`cards.view_for`). Never sent: cardId, maps, other communities' aliases, review/ownerKehila (review only to the card's adults), legacy*, updatedBy, foreign parentCard, userId of adults not live in k. Contract test fails on any extra key; 9 leak tests. The integer version can show *that* something changed, not what (accepted). | +1.5 d |
+
+### 8b. "Should" items that change the design
+
+| Finding | Change |
+|---|---|
+| S1 two F# of one community in a group | Never merged by the migration; at most one link per (card, community), enforced at write time; goes to the report. |
+| S2 chains in grouping | Group only by the same adult pair, or one adult whose self figure matches; longer chains go to the report. |
+| S3 card id | New ULID per group on first apply, stored on links; reruns skip linked families. |
+| S4 family leaves community A | A's link becomes read-only for A's gabbai (except A's layer) while the card has an account elsewhere. |
+| S5 split vs "gabbai sees a card only after invite" | Explicit exception: B sees only what it showed of the father's figure (names, relation, gender, birth, דור ב׳ · עזב); no phone, no ill. Owner decides under Q5. |
+| S6 side effects idempotent | Every post-save hook listed and made idempotent (conditional puts by pid), tested twice; nightly reconcile in `infra/modules/jobs` with an alarm. |
+| S7–S10 | Missing card: skip + log; delete vs join race: conditional delete, reconcile collects orphans; orphan gabbai blocks ignored then pruned; caps: a merge over a cap is refused and reported. |
+| S11 performance | List ≤ 2 batch reads, p95 ≤ +60 ms; own tree ≤ 3 GetItems. |
+| N3/N4 | Differing `noKaddish`/`ill` always reported; `phoneToKehila` kept per community, never OR-ed. |
+
+### 8c. Decision rows, updated
+- **D2:** link unchanged; pre-migration copy in sibling `LEGACY#F#<id>`, never on the link.
+- **D4:** the facade joins, translates ids both ways, splits write payloads, returns only the audience's whitelist.
+- **D6:** synchronous, idempotent hooks, nightly reconcile with an alarm.
+- **D8:** one stored switch read by every writer; apply only in freeze after a quiet period; rollback in three exactness classes.
+- **D9 (replaced):** ids are local to each community; the card holds only card ids, no aliases; consumers unchanged.
+- **D10 (new):** one integer version for old clients; split versions optional; 409 = the family as the caller's community sees it.
+- **D11 (new):** per-audience output whitelist with a contract test.
+
+### 8d. Effort, updated
+Report 3–4 · card/link code 11–14 · migration tools 6–7 · client 4–6 · dev cut-over + QA 3–4 · beta/live 2–3 · review 0.5. **Total ≈ 30–39 dev-days** (was 22–30).
