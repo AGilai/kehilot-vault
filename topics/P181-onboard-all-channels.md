@@ -21,3 +21,7 @@ Owner (9.12, after a talk with Noam): a קבוע who onboards gets every capabil
 6. Posts in closed channels never reach the printed sheet (by design).
 7. Side bug: PUT family/tree accepts `ill` straight from the client (heart without a name).
 8. 2.11 "drop registered listeners" vs. listeners as the דור ב׳ path: to be restated.
+
+## Owner split (9.12 evening)
+1. **What a קבוע and a דור ב׳ can do** — capabilities only; communication left out: for now every message is public.
+2. **Channels** — back to channel management as built: per channel who receives and who may publish; a message arrives with its channel's badge; the feed can filter by channel.
