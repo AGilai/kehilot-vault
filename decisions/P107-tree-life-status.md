@@ -13,3 +13,4 @@ Design: [[designs/P107-tree-life-status]]
 | 19.11 | ז״ל saves immediately on confirm |  |
 | 24.11 | Never write "דמות/דמויות" on screen |  |
 | 10.12 | **Tree "missing" dot = mandatory fields only (owner): the Hebrew first name and the father's name. The mother's name is not mandatory (asked only where מי שברך needs it). Tribe dropped from the dot (CTO reading: not named as mandatory).** All four rules (dot, card head, my details, gabbai card) become one. Report: Monderer family, 2 daughters-in-law flagged for their parents' names. | owner ~10:35 |
+| 10.12 | **Correction (owner ~10:40): tribe IS mandatory for males (the gabbai must know it). A daughter-in-law is not checked for her father's name (Hebrew first name only).** Son-in-law keeps first + father + tribe (CTO reading). Mother's name never mandatory. | owner |
