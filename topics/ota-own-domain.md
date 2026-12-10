@@ -69,7 +69,7 @@ Stays on Expo. No filtered iPhone has been reported, TestFlight is Noam's lane, 
 **Off-device (done 10.12, runner):**
 - `tests/otaOwnDomain.test.ts`: the header → file mapping and every bad header (400); the manifest builder (hashes, keys, our host only, no Expo host anywhere in the manifest, upload order); an end-to-end run against a local stand-in for CloudFront. A phone that can reach only our host gets the whole update. A changed file, a leftover `assets.eas.dev` URL and a missing protocol header are each caught. Also the config switch and the workflow rules.
 - A real `expo export --platform android` of this branch → build → local server with ota.js → check: **ok, 30 files, 15.5 MB, all from the one host**.
-- Full typecheck + npm suite on the runner: see the handoff.
+- Runner, branch 91354659: typecheck clean; npm suite 5,003 tests, 0 failing (1 skipped); server suite 5,154 tests OK.
 - `terraform plan` (dev, no apply): **5 to add, 2 to change, 0 to destroy**: OIDC provider, role, role policy, CloudFront function, response headers policy; distribution (+2 behaviours) and bucket policy (same document re-read). No Lambda changes. Text: `~/work/kehilot-drafts/ota-own-domain-tfplan-20261210.txt`.
 
 **After the apply, before any Play build (CTO, 10 min):** publish once (promote-beta by hand, or the next ship), then from this box: `node tools/ota_publish.mjs check --url https://kehilot.meyodea.com/ota/manifest --platform android --runtime 7 --channel beta`.

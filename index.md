@@ -64,6 +64,7 @@ Map of every topic. Live status: [[board]]. Rules for sessions: README. Team rul
 - [[deploys]] — פריסות ל-dev
 - [[android-beta]] — בטא באנדרואיד
 - [[android-credential-manager]] — כניסה באנדרואיד: Credential Manager (תכנית)
+- [[ota-own-domain]] — עדכונים דרך הדומיין שלנו (תכנית + ענף, 10.12)
 - [[ios]] — אייפון ו-TestFlight
 - [[P102-offline]] — P102 עובד בלי אינטרנט
 - [[P99-update-required]] — P99 תאימות אפליקציה-שרת
