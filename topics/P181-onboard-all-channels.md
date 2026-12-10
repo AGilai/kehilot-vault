@@ -41,3 +41,8 @@ CTO proposal (not yet decided): one list concept (group: all/חברים/קבוע
 
 ## Built and deployed (9.12 night, dev 0.1.196)
 Channel populations live on dev (merge of feat/p181-channel-populations; QA 26/26). Unmigrated channels behave as before. Dry run of tools/p181_migrate_channels.py on dev: 12 communities, 16 channels, 14 to migrate, 43 popClass stamps. נריה and נריה טסט: announcements receivers unchanged (10→10, 5→5), publishers management. Drops only in test communities: קהילת הדגמה "צעירי הקהילה" 2→0, Smoke chats 9→0 (unclassified). --apply waits for the owner.
+
+## Owner 10.12: דור ב׳ joins AS דור ב׳
+Owner: a child joins with the status דור ב׳; the gabbai knows who he is, approves him and onboards him only as such.
+Code check 10.12: not built. Approval (`routes_admin.approve`) attaches only to adult figures (self/spouse, `adult_figures`) or makes a NEW family; invites have no דור ב׳ kind; the approve UI has no דור ב׳ option. Today a child either joins by a general link as a listener (no family link), or, if his join request is approved, becomes a full member with a new family of his own (more rights than intended).
+Next: design "approve as דור ב׳ of family X" (pick his child figure), plus a דור ב׳ invite from the child figure; the account is tied to the figure and gets the דור ב׳ rights (no מי שברך, no heart, no tree edit). This also activates the דור ב׳ chip in P181/P181b.
