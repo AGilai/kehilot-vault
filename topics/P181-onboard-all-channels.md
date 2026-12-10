@@ -46,3 +46,6 @@ Channel populations live on dev (merge of feat/p181-channel-populations; QA 26/2
 Owner: a child joins with the status דור ב׳; the gabbai knows who he is, approves him and onboards him only as such.
 Code check 10.12: not built. Approval (`routes_admin.approve`) attaches only to adult figures (self/spouse, `adult_figures`) or makes a NEW family; invites have no דור ב׳ kind; the approve UI has no דור ב׳ option. Today a child either joins by a general link as a listener (no family link), or, if his join request is approved, becomes a full member with a new family of his own (more rights than intended).
 Next: design "approve as דור ב׳ of family X" (pick his child figure), plus a דור ב׳ invite from the child figure; the account is tied to the figure and gets the דור ב׳ rights (sends מי שברך names; no heart in the family tree — the family owner only; no tree edit). This also activates the דור ב׳ chip in P181/P181b.
+
+## 10.12 — owner: audiences beyond channels
+דור ב׳ (and other) abilities are set per feature by an audience, not by fixed rules: seats (who may set the family seats), forms (who sees each form), later menu and מי שברך. The P181 population block is the one control to reuse ([[feedback-one-box-control]] spirit: one picker, no copies).
