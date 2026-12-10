@@ -13,5 +13,5 @@ decisions: "[[decisions/P121-channels]]"
 
 ## P184 draft 2 (10.12, owner's model)
 - Same artifact link (version label טיוטה 2). A manager runs the channel like management except delete; appoints/removes managers, himself too, while one remains; chats may have managers; main channel management-only. Gabbai sees "שינויים של מנהלי הערוץ" (people + settings), each undoable. Directory-hidden families only as "ועוד {n}".
-- Open: if management removes every manager, the channel returns to management only?
+- Decided 10.12: at least one manager always; management appoints itself to take over, or deletes the channel.
 - Status: sent to owner
