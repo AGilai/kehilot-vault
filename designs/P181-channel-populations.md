@@ -12,3 +12,12 @@ decisions: "[[decisions/P121-channels]]"
 - Designer's open questions: (1) remove הרשאת שליחה fully, or keep a personal block; (2) today's "כל הקהילה" without listeners → four groups (unclassified drop out) or כולם (opens to listeners); (3) show the דור ב׳ chip before children are linked; (4) a separate מאזינים chip; (5) chip counts follow the gender choice or show the total.
 
 ![[designs/img/P181-channel-populations.png]]
+
+## P181b-channels-page (draft 1, 10.12)
+- Artifact: https://claude.ai/artifact/8wHdxdJUuKCUY5Y2RdocxL
+- Source: `design/mockups/frames/P181b-channels-page.html` (designer, copy-edited; "להמשיך לערוך" added to the unsaved dialog)
+- Compact list rows; one editor with שמירה/ביטול in its title bar (grey until changed, "✓ נשמר"); "ערוץ חדש" as the last list row; message types (מזל טוב, השתתפות בצער) as sub-rows of "הודעות הקהילה" with "מי מפרסם" + "מי רואה" population blocks; no instant-save.
+- Open: (1) plain "הודעה" follows the channel's publishers (designer's choice) vs own row; (2) "מי רואה" groups only, no name list.
+- Status: sent to owner
+
+![[designs/img/P181b-channels-page.png]]
