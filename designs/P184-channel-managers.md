@@ -10,3 +10,8 @@ decisions: "[[decisions/P121-channels]]"
 - Gabbai appoints managers in the channel editor; manager's "הערוצים שאני מנהל/ת" (בערוץ / אפשר להוסיף); gabbai sees "שינויים של מנהלי הערוץ · נוספו: 3 · הוסרו: 1" with הסרה/החזרה; gender locked, groups open (no listeners/דור ב׳); no managers for the main channel and chats; only directory names + "ועוד {n} שלא מופיעים באלפון"; grant ends for good with the role.
 - Open: lock groups too? show the hidden count? notify an added person (rec. no)? may an אורח be a manager?
 - Status: sent to owner
+
+## P184 draft 2 (10.12, owner's model)
+- Same artifact link (version label טיוטה 2). A manager runs the channel like management except delete; appoints/removes managers, himself too, while one remains; chats may have managers; main channel management-only. Gabbai sees "שינויים של מנהלי הערוץ" (people + settings), each undoable. Directory-hidden families only as "ועוד {n}".
+- Open: if management removes every manager, the channel returns to management only?
+- Status: sent to owner
