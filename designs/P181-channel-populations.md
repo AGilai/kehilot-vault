@@ -18,6 +18,6 @@ decisions: "[[decisions/P121-channels]]"
 - Source: `design/mockups/frames/P181b-channels-page.html` (designer, copy-edited; "להמשיך לערוך" added to the unsaved dialog)
 - Compact list rows; one editor with שמירה/ביטול in its title bar (grey until changed, "✓ נשמר"); "ערוץ חדש" as the last list row; message types (מזל טוב, השתתפות בצער) as sub-rows of "הודעות הקהילה" with "מי מפרסם" + "מי רואה" population blocks; no instant-save.
 - Open: (1) plain "הודעה" follows the channel's publishers (designer's choice) vs own row; (2) "מי רואה" groups only, no name list.
-- Status: sent to owner
+- Status: draft 2 (lighter blocks) approved 10.12; handed to Noam (spec docs/specs-pending/UX-P181b.md, main c9c39736)
 
 ![[designs/img/P181b-channels-page.png]]
