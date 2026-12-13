@@ -172,3 +172,4 @@
 - 13.12: Play service-account key rotated (owner deleted the old key; new key verified). Old key from the 10.12 chat is dead.
 - 13.12: internal track list "צוות" = owner + Noam (iPhone); others on Kehilot-Alpha. 100051 not reaching owner yet — opt-in check pending.
 - 13.12: owner: release 100051 the usual way. Kehilot-Alpha -> 100051 committed (in Google review). Internal-track delivery to the owner failed (phone stayed on 100041 even after reinstall). Internal app sharing terms accepted, link made, not used. TODO: show the native build number next to the version in the app (owner).
+- 13.12 16:22: **0.1.199 on dev** (P182, P183, P184 + safety fixes, P187, משוב status). QA 27/27, נריה live read 65/0, smoke 478. 01M8TKPK marked fixed; 01M9G56S → feedback. Noam asked to invite his son as דור ב׳ (first real P183 run).
