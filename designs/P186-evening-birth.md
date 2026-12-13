@@ -23,3 +23,8 @@ decisions: "[[decisions/P107-tree-life-status]]"
 ## P186 draft 5 (13.12, owner's 4-control spec)
 - Same link (label טיוטה 5). Two rows עברי / לועזי × (pencil + day/month/year), all equal and plain; the closed row locked with computed values. One checkbox: Gregorian open "הלידה הייתה אחרי השקיעה"; Hebrew open "הלידה הייתה בליל {day}, לפני חצות". Shown inside the full person card ("תאריכים" group), saved with the card's שמירה. Copy-edited.
 - Status: sent to owner
+
+## P186 drafts 6–7 (13.12)
+- d6: עברי/לועזי inside each row, default Hebrew, active row distinct, hint. Concept approved.
+- d7: relaxed look — small text tabs, compact selects, locked row as quiet text. Copy-edited.
+- Status: approved by owner 13.12 (Noam aligns PR40)
