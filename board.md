@@ -164,3 +164,5 @@
 - 2.12 16:xx: P163 r5 frame https://claude.ai/artifact/F86MXxGk5dArrxZPKpQzg3; owner: like a word processor — B/colour/size only on selection (no selection = what is typed next). Building r5 + per-word size, e2e test d20714b1 is the gate.
 - 2.12: P163 copy review r6 in kehilot-drafts/p163-card-editor/copy-r6.md — apply after round 7 lands (he.json busy). Rulings: keep owner-approved font names (incl. כותרת), pc.fitOk = כרטיס, hist.pick = before.
 - 3.12 לתכנן (אסף 2.12 לילה): התקדמות לקוחות הווב (P163 בפריסת צהריים) + כרטיסים: גישה לסגנון כרטיסים — להתחיל מבר מצווה (P161, יצאו ״עומדים״ ויפים), אולי גם גרסה שוכבת; עורך לכרטיסים — אולי אותו עורך בגרסה ״פשוטה״: כרטיס בא עם סט סגור של סגנונות (project-card-sets).
+
+- 13.12 owner: deploy 0.1.199 right after Noam's P184 follow-ups merge (P182 + P183 + P184 + משוב). First real P183 check: מתן (Noam's son) joins as דור ב׳ via Noam's child invite.
