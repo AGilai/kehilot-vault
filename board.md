@@ -170,4 +170,4 @@
 - 13.12: play-559 got testing-track permissions (owner). Build 100051 uploaded to internal (completed). Next: owner checks password save on the phone, then Kehilot-Alpha, then the reply to the reporter (01M9FYH2).
 
 - 13.12: Play service-account key rotated (owner deleted the old key; new key verified). Old key from the 10.12 chat is dead.
-- 13.12: owner uses only closed testing (Kehilot-Alpha); the internal track has no testers. 100051 on internal reached no one.
+- 13.12: internal track list "צוות" = owner + Noam (iPhone); others on Kehilot-Alpha. 100051 not reaching owner yet — opt-in check pending.
