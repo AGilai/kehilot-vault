@@ -18,4 +18,4 @@ decisions: "[[decisions/P121-channels]]"
 
 ## P184 draft 3 (13.12, owner feedback)
 - Same artifact link (version label טיוטה 3). No gabbai undo: read-only log "מה השתנה בערוץ" (link at the bottom of the editor; management and managers see the same log; management rows as "הנהלת הקהילה"). "אנשים בערוץ" folded into "מי מקבל": one number, line "כולל 3 שנוספו בשם, בלי אחת שהוסרה", button "רשימת האנשים". "מי מפרסם" its own row. Copy-edited.
-- Status: sent to owner
+- Status: approved by owner 13.12 (Noam builds)
