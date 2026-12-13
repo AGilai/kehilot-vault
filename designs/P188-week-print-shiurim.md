@@ -5,4 +5,4 @@ Source: member report 01M9QZZJ (13.12). Frame: design/mockups/frames/P188-week-p
 - "עוד שיעורים" block, up to 3, only in the white space under ימי החול; rabbi on the same line; give-up order: block → rabbi names → shrink. Never a second page.
 - The print code is src/schedule/timesPrint.ts (kind week), not Sheet.tsx.
 - Cost on נריה: rows a little lower (18.2→16px with personal zmanim; 25→21.4 without).
-- Status: sent to owner
+- Status: approved by owner 13.12 (Shabbat shiurim held every Shabbat go in); building

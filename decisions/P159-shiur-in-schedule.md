@@ -18,3 +18,4 @@ Design: [[designs/P159-shiur-in-schedule]]
 | 13.12 | **P187 draft 5 approved** (including "מחר!" when the times card shows tomorrow). Built in-house. | owner ~15:45 |
 | 13.12 | **Owner: shiur occurrences + details (→ frame P189):** move this week's occurrence to another day, a note for one occurrence, a clear cancel; a one-off shiur for a single date ("היום שיעור השלמה…"); link a brochure (attachment notice) to a shiur; pressing a shiur anywhere opens its details: the brochure if linked, otherwise a short info sheet with "השיעורים לכל השבוע" at its bottom. | owner ~18:40 |
 | 13.12 | **P188 (shiurim on the week print) draft 1** sent: daily shiurim as rows inside ימי החול and the Shabbat box; an "עוד שיעורים" block (up to 3) only in free space; dropped first. | CTO |
+| 13.12 | **P188 approved (owner):** Shabbat shiurim that meet every Shabbat go into the print's Shabbat box. Build. | owner ~18:50 |
