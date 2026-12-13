@@ -27,3 +27,4 @@ Design: [[designs/P121-channels]]
 | 13.12 | **Channel managers do not post gabbai-only types** (weekly, event, other "gabbaim only" types). A manager posts the regular types in their channel; type rules apply to managers as to anyone. | owner |
 | 13.12 | **P181c approved:** "מאזינים" chip in מי מקבל (whole group only, never by name; not with כולם; greyed by גברים/נשים and does not come back on by itself; none in מי מפרסם). Joins Noam's P181b scope. | owner |
 | 13.12 | **CTO takes 4 PR41 safety items to deploy today** (listeners hidden from managers; list switch keeps hidden recipients; no דור ב׳ by name; managers can't post gabbai-only types). Noam keeps the log/design follow-ups for a later deploy. Deploy 0.1.199 when they pass. | owner |
+| 13.12 | **Owner: the CTO takes all of Noam's open Kehilot tasks** (P184 follow-ups, PR40 → P186, P181b + P181c). Noam told to skip them; the iOS lane stays his. | owner |
