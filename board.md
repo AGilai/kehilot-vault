@@ -168,3 +168,5 @@
 - 13.12 owner: deploy 0.1.199 right after Noam's P184 follow-ups merge (P182 + P183 + P184 + משוב). First real P183 check: מתן (Noam's son) joins as דור ב׳ via Noam's child invite.
 
 - 13.12: play-559 got testing-track permissions (owner). Build 100051 uploaded to internal (completed). Next: owner checks password save on the phone, then Kehilot-Alpha, then the reply to the reporter (01M9FYH2).
+
+- 13.12: Play service-account key rotated (owner deleted the old key; new key verified). Old key from the 10.12 chat is dead.
