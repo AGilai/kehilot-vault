@@ -6,4 +6,4 @@ Noam's implementation is in [PR #41](https://github.com/AGilai/kehilot/pull/41) 
 
 The audit starts when enabled for existing channels and records creation for new channels. P183 remains in Asaf's lane.
 
-See the [cloud verification and browser artifacts](https://github.com/AGilai/kehilot/actions/runs/49099822935) and [[handoffs/2026-12-13-p184-channel-managers]].
+See the [client and server verification](https://github.com/AGilai/kehilot/actions/runs/49100173286), [browser verification and artifacts](https://github.com/AGilai/kehilot/actions/runs/49100607795), and [[handoffs/2026-12-13-p184-channel-managers]].
