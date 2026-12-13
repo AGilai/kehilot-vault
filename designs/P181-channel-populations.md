@@ -28,3 +28,5 @@ decisions: "[[decisions/P121-channels]]"
 - A "מאזינים" chip in "מי מקבל", combinable with the class groups (not with "כולם"); listeners only as a whole group (not in רשימת האנשים / name list); counted in the number ("כולל 23 מאזינים"); grey when גברים/נשים; none in "מי מפרסם". Reverses the 9.12 "no separate listeners chip" (owner 13.12).
 - Open: after the chip greys out, switching back to "גברים ונשים" keeps it off (rec.).
 - Status: sent to owner
+
+- P181c: approved by owner 13.12.
