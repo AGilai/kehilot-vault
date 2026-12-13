@@ -24,3 +24,4 @@ Design: [[designs/P107-tree-life-status]]
 | 13.12 | **P186 draft 5 feedback (owner): rows look the same.** Put עברי / לועזי inside the row as its first control (press = choose the set); default Hebrew; active row clearly coloured, the other greyed; maybe a ⇅ swap icon; a short hint by "תאריך לידה" ("לוחצים על עברי או לועזי…"). Draft 6. | owner ~14:00 |
 | 13.12 | **P186 concept approved (owner, draft 6):** label inside each row (עברי/לועזי), default Hebrew, active row distinct, other locked + computed, hint, one checkbox per side. Look must be lighter ("boxes massive, buttons big") — draft 7 = visual only. | owner ~14:15 |
 | 13.12 | **P186 draft 7 approved (owner: "now I am happy").** Noam aligns PR40 to the frame. | owner ~14:25 |
+| 13.12 | **P186 built in-house on Noam's PR40 branch (his server work and flag kept) and merged to main** (runner npm 5060/0, server 5206 OK). For the next deploy. Rabbi confirmation of the sunset rule still before go-live. | CTO |
