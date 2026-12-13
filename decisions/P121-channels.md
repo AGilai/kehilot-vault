@@ -22,3 +22,4 @@ Design: [[designs/P121-channels]]
 | 13.12 | **P184 log (owner):** management's actions show as "הנהלת הקהילה (name)" — both the body and who in it; the log covers the channel's whole life. | owner ~10:00 |
 | 13.12 | **P184 draft 3 approved (owner "all approved to go").** Noam (Codex) builds it on top of PR37/P181b. | owner ~10:05 |
 | 13.12 | **dev channel migration applied (owner OK).** p181_migrate_channels --env dev --apply: 15 channels migrated, 15 stamps; live נריה unchanged (read check 65/0); rerun = nothing left. | owner ~10:05 |
+| 13.12 | **PR38 (Noam, "ערוצים מוצעים" at approval/invite) closed (owner):** channels follow the rule (מי מקבל). An exception for a person is added by hand in the channel after onboarding (P184 רשימת האנשים). Spare the effort for now. | owner ~10:40 |
