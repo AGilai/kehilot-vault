@@ -19,3 +19,7 @@ decisions: "[[decisions/P107-tree-life-status]]"
 - Same link (label טיוטה 4). "תאריך לידה ⓘ": two rows עברי / לועזי, a pencil at each row's start opens it (day/month/year selects, Gregorian too) and closes the other; the closed row shows its computed value. One box in the open row: "הלידה הייתה בין השקיעה לחצות" (both sides). Evening shown as a gold "אחרי השקיעה" pill. Blank = "לבחירה". ⓘ explains with an example. Copy-edited.
 - Open: same two-row pattern for marriage/death dates later (rec. yes, separate frame).
 - Status: sent to owner
+
+## P186 draft 5 (13.12, owner's 4-control spec)
+- Same link (label טיוטה 5). Two rows עברי / לועזי × (pencil + day/month/year), all equal and plain; the closed row locked with computed values. One checkbox: Gregorian open "הלידה הייתה אחרי השקיעה"; Hebrew open "הלידה הייתה בליל {day}, לפני חצות". Shown inside the full person card ("תאריכים" group), saved with the card's שמירה. Copy-edited.
+- Status: sent to owner
