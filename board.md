@@ -166,3 +166,5 @@
 - 3.12 לתכנן (אסף 2.12 לילה): התקדמות לקוחות הווב (P163 בפריסת צהריים) + כרטיסים: גישה לסגנון כרטיסים — להתחיל מבר מצווה (P161, יצאו ״עומדים״ ויפים), אולי גם גרסה שוכבת; עורך לכרטיסים — אולי אותו עורך בגרסה ״פשוטה״: כרטיס בא עם סט סגור של סגנונות (project-card-sets).
 
 - 13.12 owner: deploy 0.1.199 right after Noam's P184 follow-ups merge (P182 + P183 + P184 + משוב). First real P183 check: מתן (Noam's son) joins as דור ב׳ via Noam's child invite.
+
+- 13.12: play-559 got testing-track permissions (owner). Build 100051 uploaded to internal (completed). Next: owner checks password save on the phone, then Kehilot-Alpha, then the reply to the reporter (01M9FYH2).
