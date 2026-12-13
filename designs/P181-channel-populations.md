@@ -21,3 +21,10 @@ decisions: "[[decisions/P121-channels]]"
 - Status: draft 2 (lighter blocks) approved 10.12; handed to Noam (spec docs/specs-pending/UX-P181b.md, main c9c39736)
 
 ![[designs/img/P181b-channels-page.png]]
+
+## P181c-listeners-chip (draft 1, 13.12)
+- Artifact: https://claude.ai/artifact/PWGHufbBGvpDmkyoxBHYFS
+- Source: `design/mockups/frames/P181c-listeners-chip.html` (designer, copy-edited)
+- A "מאזינים" chip in "מי מקבל", combinable with the class groups (not with "כולם"); listeners only as a whole group (not in רשימת האנשים / name list); counted in the number ("כולל 23 מאזינים"); grey when גברים/נשים; none in "מי מפרסם". Reverses the 9.12 "no separate listeners chip" (owner 13.12).
+- Open: after the chip greys out, switching back to "גברים ונשים" keeps it off (rec.).
+- Status: sent to owner
