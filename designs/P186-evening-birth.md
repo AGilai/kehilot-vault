@@ -14,3 +14,8 @@ decisions: "[[decisions/P107-tree-life-status]]"
 ## P186 draft 3 (13.12, owner's toggle model)
 - Same link (label טיוטה 3). Toggle "עברי | לועזי": one side editable, the other locked and computed. Gregorian mode: "הלידה הייתה אחרי השקיעה" (Hebrew +1); Hebrew mode: "הלידה הייתה אחרי השקיעה ולפני חצות" (Gregorian −1). Same stored flag; switching keeps the moment. Copy-edited.
 - Status: sent to owner
+
+## P186 draft 4 (13.12, owner feedback + pencil idea; Fable)
+- Same link (label טיוטה 4). "תאריך לידה ⓘ": two rows עברי / לועזי, a pencil at each row's start opens it (day/month/year selects, Gregorian too) and closes the other; the closed row shows its computed value. One box in the open row: "הלידה הייתה בין השקיעה לחצות" (both sides). Evening shown as a gold "אחרי השקיעה" pill. Blank = "לבחירה". ⓘ explains with an example. Copy-edited.
+- Open: same two-row pattern for marriage/death dates later (rec. yes, separate frame).
+- Status: sent to owner
