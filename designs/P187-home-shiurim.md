@@ -11,4 +11,4 @@ Source: owner reports 01M9NXRZ + 01M9NXTP (12.12). Frame: design/mockups/frames/
 - Draft 3 (13.12, owner: "not clear, needs full separation, title שיעורים"): separate שיעורים card under the times card (olive edge), title + up to 3 upcoming rows in normal ink + "השיעורים לכל השבוע"; gabbai עריכה by the title; none upcoming → title + link. Moves with the times card, hidden when it is collapsed.
 - Draft 4 (13.12, owner rules): card = next 3 not in the shown day, rolling 7 days, rows "יום ראשון, 20.12 · הרב …"; nothing to list → no card, two links at the times card foot (gabbai עריכה at the end of the shiurim link). Copy-edited.
 - Draft 5 (13.12): shown-day row "היום!/מחר! ובכל יום ראשון · …"; card rows "ימי ראשון · …"; no dates (owner rule: dates are Hebrew). Copy-edited.
-- Status: draft 5 sent to owner
+- Status: approved by owner 13.12 (building)
