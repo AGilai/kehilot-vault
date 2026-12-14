@@ -6,4 +6,4 @@ Source: owner 13.12 (after member reports 01M9R03M). Frame: design/mockups/frame
 - One-off shiur: "קבוע | חד־פעמי"; a Hebrew date instead of days; Home "היום! חד־פעמי · …".
 - Brochure = a link to an existing message with a file; "צירוף קובץ חדש" goes through the normal compose.
 - Model: ShiurChange {date, at?, moveTo?, note?, off?, reason?}; Shiur.date? (one-off); Shiur.brochure? {messageId}.
-- Status: approved by owner 13.12; building
+- Status: built, reviewed (9 fixes), copy-edited; merged to main 14.12 (ad97fd40) for 0.1.201
