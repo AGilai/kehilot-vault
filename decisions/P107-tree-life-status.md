@@ -25,3 +25,4 @@ Design: [[designs/P107-tree-life-status]]
 | 13.12 | **P186 concept approved (owner, draft 6):** label inside each row (עברי/לועזי), default Hebrew, active row distinct, other locked + computed, hint, one checkbox per side. Look must be lighter ("boxes massive, buttons big") — draft 7 = visual only. | owner ~14:15 |
 | 13.12 | **P186 draft 7 approved (owner: "now I am happy").** Noam aligns PR40 to the frame. | owner ~14:25 |
 | 13.12 | **P186 built in-house on Noam's PR40 branch (his server work and flag kept) and merged to main** (runner npm 5060/0, server 5206 OK). For the next deploy. Rabbi confirmation of the sunset rule still before go-live. | CTO |
+| 14.12 | **P186 wording (owner):** no "בליל". Hebrew side's checkbox = "הלידה הייתה ב־{greg date}, אחרי השקיעה" (the evening that opens the chosen day); without a full date "הלידה הייתה בערב הקודם, אחרי השקיעה". Gregorian side unchanged. | owner |
