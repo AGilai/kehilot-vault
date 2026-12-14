@@ -7,3 +7,4 @@ related: [[P159-shiur-in-schedule]]
 | Date | Decision (owner) | Notes |
 |---|---|---|
 | 14.12 | When a definer saves a shiur (new, one-week change, cancel, one-off) they can also publish a message about it to the board; the message is linked to the shiur (its עלון, as P189). A checkbox "also publish a message" turns the save into a 2-step wizard (shiur → message, text or designed). Owner stressed PC (larger screen). Sent to the designer. | owner |
+| 14.12 | **Frame approved with answers:** 1 a published message replaces the personal "מה משתנה" notice (no double push); 2 checkbox unticked by default every time; 3 press: message with a file → the file, message without a file → the message, no linked message → the info sheet as today; 4 one server request, all or nothing; 5 a one-week change keeps an existing file brochure (the message goes to the board but doesn't replace it). | owner ~17:00 |
