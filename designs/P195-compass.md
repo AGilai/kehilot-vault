@@ -10,4 +10,4 @@ related: [[decisions/P195-compass]]
 | 15.12 | Draft 2 (Fable + copy editor): two placements, (a) a pill in the "הוספת זמנים" row and (b) a full row "כיוון ירושלים" (also as the first item of a future "תפילה ולימוד" section); a livelier dial (rose with ticks, a Jerusalem-walls medallion docking in a gate, a shrinking wedge, warmth in four bands from tekhelet through gold to olive, a facing moment with one haptic); a live demo; the states redone | https://claude.ai/artifact/Vkddpta244PhBJbappHbXr (v2) · repo 8096e585 | approved 15.12 with colour change |
 
 Open questions (designer recommends): 1. PC: hide; 2. icon-only button; 3. great-circle direction abroad (as P152). Copy-editor note: "הר הבית" vs "ירושלים"/"מקום המקדש" on the dial is a question for the community rabbi.
-| 15.12 | Draft 3: traffic-light warmth (pomegranate / amber / olive) | same artifact v3 · repo 93e708bd | in build |
+| 15.12 | Draft 3: traffic-light warmth (pomegranate / amber / olive) | same artifact v3 · repo 93e708bd | merged (feat/p195-compass) |
