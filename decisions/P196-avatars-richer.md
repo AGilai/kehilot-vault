@@ -7,3 +7,4 @@ related: [[P124-avatar-gallery]]
 | Date | Decision (owner) | Notes |
 |---|---|---|
 | 15.12 | Extend the avatar set: thinner faces and more variety so figures don't all look alike; a range of greys (black, dark grey, grey, light grey, white, maybe salt-and-pepper); more baldness options (קרחת). Sent to Fable (owner's ask) as frame P196, including a release plan for old apps. | owner ~19:40 |
+| 15.12 | **Main point (owner): the mid-age gap.** At 50 the faces jump from a 20–30 look to an old man. Add mid-age steps (40s, 50s/60s) with believable markers (light lines, greying temples, thinning hair, reading glasses), never elderly. | owner ~19:50 |
