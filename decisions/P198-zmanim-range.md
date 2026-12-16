@@ -11,3 +11,4 @@ related: [[designs/P198-zmanim-range]]
 | 16.12 | No rabbi question for tzeit: show what we know. | |
 | 16.12 | Never label a method "לוח הקהילה": use "הזמן המקובל". צאת השבת shows 5 common opinions (Geonim/GRA, הזמן המקובל, Chazon Ish, רבנו תם, 90 min). Spelling "רבנו תם". | Draft 2.1. Fable chose Geonim 4.61°, Chazon Ish 45 min (40 = same as 8.5° that date), 90 fixed min — owner to confirm. |
 | 16.12 | Owner: "great work - approved for coding" (draft 2.1 as drawn: Chazon Ish 45 min, "90 דקות", no 120). | Next: copy editor → dev build on a branch behind a switch → :8100 review. |
+| 16.12 | Personal "my view" for day times: simple (today) or all-methods. Pinned from inside each view ("pin as my view"), symmetric links between the two; pinned all-methods = Home card shows ranges + status dots. Also one line in הזמנים שלי. | Answers report 01M9ZMAW better than per-zman methods. Fable round 3 → owner → copy editor → added on feat/p198-zmanim-range. |
