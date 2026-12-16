@@ -12,3 +12,9 @@ Real numbers: Neria, 20.12.2026 (10 Tevet), now 16:30 and 17:45.
 Open: direction; which opinions count for tzeit/fast end and mincha end (rabbi); Shabbat end; Home dot; link to הגדרת היום.
 
 ![](img/P198-zmanim-range-1.jpg)
+
+## Draft 2 (16.12, Fable)
+Same artifact (index = round 2, round1.html kept) · frame `design/mockups/frames/P198-zmanim-range-r2.html`
+Phone hybrid: day axis overview (stacked rows, broken scale: >60 min gaps collapse to "//") → tap opens the zman page. Seven fixed rows; Shabbat adds צאת השבת (table vs Rabbeinu Tam). Web: axis + method list. No toggle.
+
+![](img/P198-zmanim-range-2.jpg)
