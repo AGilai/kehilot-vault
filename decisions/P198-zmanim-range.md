@@ -10,3 +10,4 @@ related: [[designs/P198-zmanim-range]]
 | 16.12 | Phone = hybrid (A axis overview, tap → C detail); web = A + list. No Sephardi/Ashkenazi toggle: methods already cover it, the member knows their method. Rows: dawn/fast start, shema, tefila, mincha, mincha ketana, plag, tzeit/fast end; + Shabbat end on Shabbat. Ma'ariv not a row (early Ma'ariv = plag row). | Tzeit row shows the methods we already compute, like every row. |
 | 16.12 | No rabbi question for tzeit: show what we know. | |
 | 16.12 | Never label a method "לוח הקהילה": use "הזמן המקובל". צאת השבת shows 5 common opinions (Geonim/GRA, הזמן המקובל, Chazon Ish, רבנו תם, 90 min). Spelling "רבנו תם". | Draft 2.1. Fable chose Geonim 4.61°, Chazon Ish 45 min (40 = same as 8.5° that date), 90 fixed min — owner to confirm. |
+| 16.12 | Owner: "great work - approved for coding" (draft 2.1 as drawn: Chazon Ish 45 min, "90 דקות", no 120). | Next: copy editor → dev build on a branch behind a switch → :8100 review. |
