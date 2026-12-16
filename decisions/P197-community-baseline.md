@@ -1,0 +1,9 @@
+---
+topic: P197 שכבת בסיס קהילתית לגיליון
+related: [[P105-sheet-brand]] [[P83-sheet-layout]] [[P96-community-pages]]
+---
+# P197 Community baseline on every sheet layout — decisions
+
+| Date | Decision (owner) | Notes |
+|---|---|---|
+| 16.12 | A community has its own baseline (permanent items, e.g. a soldiers' blessing band). Like the Kehilot brand corners, it is drawn on every layout the community picks, including system layouts. | From Noam's request (screenshot: 1-2 system layout lost the blessing). Codex PR #43 (Neria text as a default) stays parked. For every community: its own wording and design, a new community starts empty. Next: designer frame → owner approval → copy editor → build. |
