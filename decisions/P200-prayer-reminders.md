@@ -19,3 +19,4 @@
 | 17.12 | נודניק interval is part of the row ('… חזרות · כל 1/2/5 דק׳', default 2), no sub-line. The ring has two buttons: 'הבנתי' (stop the rest) and 'הזכירו שוב' (keep nudging). | Owner |
 | 17.12 | Button wording (owner): 'הפסק לתזכר' (stop) and 'הזכר שוב' (keep nudging). | Owner |
 | 17.12 | Deployed 0.1.212 (weekdays by dates) and 0.1.213 (P200 stage 1 + P201). | CTO |
+| 17.12 | Deployed 0.1.214: Friday-morning weekday rows count for reminders (Shacharit had skipped to Sunday); the sheet computes its dates once per open (took ~2 s). | CTO |
