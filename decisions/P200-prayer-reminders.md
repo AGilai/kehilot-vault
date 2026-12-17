@@ -12,3 +12,5 @@
 | 17.12 | Shabbat has no special default sound (a beep or a few beeps is the person's choice). Shiurim use the same reminder sheet. Stage 2 (alarm) discussed later; owner leaning: on Shabbat no snooze, ring length limited up to 10 min. | Owner |
 | 17.12 | Notifications off for the app → the reminder sheet is disabled with one line to turn notifications on + settings button (not configurable while off). | Owner |
 | 17.12 | New P201: in-app "what's new" note when an update with new features lands (e.g. reminders), shown once; frame first. | Owner |
+| 17.12 | Owner approved P200 frame (stage 1) and P201 frame with CTO suggestions: notes written with each feature change, copy editor reviews, owner approves with the release; card on web only for features that exist on web; fresh installs see no card for older features. | Owner |
+| 17.12 | Web too: reminders work in the browser while the Kehilot tab is open (background tab OK): browser notification + a short sound; accuracy about a minute (background-tab timer throttling); nothing when the tab is closed. | Owner |
