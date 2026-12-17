@@ -9,3 +9,6 @@
 | 17.12 | Frame review: 'how long before' is a slider (5–60 min, step 5, default 10), not fixed chips. Repeat has two options only: 'רק היום' / 'קבוע' (every day the row appears; a weekday row → weekdays, a Shabbat row → each Shabbat). | Owner |
 | 17.12 | Stage 1 adds an Android-only sound 'חזק': plays through the alarm volume (channel audio usage ALARM), once, default sound; test on the owner's Samsung before release. iPhone: רגיל / שקט only. | Owner |
 | 17.12 | Stage 1: 'כמה פעמים' 1/2/3/5 (default 1), every 2 min, a 'הבנתי' action or opening stops the rest; swipe-away doesn't stop (stated limit). | Owner |
+| 17.12 | Shabbat has no special default sound (a beep or a few beeps is the person's choice). Shiurim use the same reminder sheet. Stage 2 (alarm) discussed later; owner leaning: on Shabbat no snooze, ring length limited up to 10 min. | Owner |
+| 17.12 | Notifications off for the app → the reminder sheet is disabled with one line to turn notifications on + settings button (not configurable while off). | Owner |
+| 17.12 | New P201: in-app "what's new" note when an update with new features lands (e.g. reminders), shown once; frame first. | Owner |
