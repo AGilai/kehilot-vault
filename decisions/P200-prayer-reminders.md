@@ -15,3 +15,4 @@
 | 17.12 | Owner approved P200 frame (stage 1) and P201 frame with CTO suggestions: notes written with each feature change, copy editor reviews, owner approves with the release; card on web only for features that exist on web; fresh installs see no card for older features. | Owner |
 | 17.12 | Web too: reminders work in the browser while the Kehilot tab is open (background tab OK): browser notification + a short sound; accuracy about a minute (background-tab timer throttling); nothing when the tab is closed. | Owner |
 | 17.12 | Tapping a sound chip plays a sample (חזק rings at alarm volume); no sub-line under חזק. The repeat-count row is named 'נודניק' (בלי / 2 / 3 / 5, every 2 min until 'הבנתי'). | Owner |
+| 17.12 | נודניק counts repetitions after the first ring: 0 / 1 / 2 / 3 with the word 'חזרות' after the chips (default 0 = rings once). Replaces 'בלי / 2 / 3 / 5'. | Owner |
