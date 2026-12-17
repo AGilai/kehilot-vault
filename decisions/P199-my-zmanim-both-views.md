@@ -13,3 +13,4 @@
 | 17.12 | Owner approved the P199 frame (round 1) for coding and the draft ⓘ texts as a start (content will be tweaked as we go). | Owner 17.12 |
 | 17.12 | Owner: no method permutations in the setup. One checkbox per zman kind (12). The method is chosen once in "הגדרת היום"; simple view = one time per zman at that method; all-methods view = all methods in the row, the dot marks his. Fine-tune later if a specific need recurs. | Owner 17.12 |
 | 17.12 | CTO detail: הגדרת היום gets "גר״א – מהנץ עד השקיעה" as the first option and default (today's card shows GRA hours); under GRA, עלות השחר at 16.1° and צאת at הזמן המקובל. Old saved variant ids map to their kind. Default checked set (עלות השחר / מנחה קטנה) still open with owner. | CTO 17.12 |
+| 17.12 | Owner: עלות השחר and מנחה קטנה checked by default (both views); P199 approved for deploy. | Owner 17.12 |
