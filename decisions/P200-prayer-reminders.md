@@ -1,0 +1,7 @@
+# P200 – prayer reminders (תזכורת לפני תפילה)
+
+| Date | Decision | By |
+|---|---|---|
+| 17.12 | Tap a prayer row → remind me 10/15/30 min before; repeat options; phone only, scheduled locally on the device (no server). Repeating reminders follow the community's actual time per date. | Owner |
+| 17.12 | Sound intensity configurable per reminder (e.g. Shabbat: a short soft sound, never nudging for hours). Local notifications sound once; custom chime needs a store build. | Owner |
+| 17.12 | Design frame first (designer), owner approval before build. iOS lane = Noam (inform via Codex after approval). | Owner |
