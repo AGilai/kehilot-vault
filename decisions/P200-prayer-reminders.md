@@ -16,3 +16,4 @@
 | 17.12 | Web too: reminders work in the browser while the Kehilot tab is open (background tab OK): browser notification + a short sound; accuracy about a minute (background-tab timer throttling); nothing when the tab is closed. | Owner |
 | 17.12 | Tapping a sound chip plays a sample (חזק rings at alarm volume); no sub-line under חזק. The repeat-count row is named 'נודניק' (בלי / 2 / 3 / 5, every 2 min until 'הבנתי'). | Owner |
 | 17.12 | נודניק counts repetitions after the first ring: 0 / 1 / 2 / 3 with the word 'חזרות' after the chips (default 0 = rings once). Replaces 'בלי / 2 / 3 / 5'. | Owner |
+| 17.12 | נודניק interval is part of the row ('… חזרות · כל 1/2/5 דק׳', default 2), no sub-line. The ring has two buttons: 'הבנתי' (stop the rest) and 'הזכירו שוב' (keep nudging). | Owner |
