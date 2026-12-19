@@ -8,3 +8,6 @@
 | 19.12 | Times are computed (Hebrew calendar + the zmanim engine at the chosen place), never hard-coded. Every מנחה row of that day from the schedule is shown (e.g. מנחה גדולה and מנחה), the gabbai's fast-day change in gold with its note. | Owner |
 | 19.12 | Owner, strict rule for now: the card appears at 19:00 the day before the fast day and stays until the fast ends (all fasts, incl. ט׳ באב and a Sunday fast). | Owner |
 | 19.12 | Owner: title leads with the day word ('מחר: צום עשרה בטבת', 'היום: …', 'הערב: תשעה באב'). Evening-start fasts (ט׳ באב) show from the morning of the eve ('הערב'); dawn fasts from 19:00 the day before; Shabbat is fine. | Owner |
+| 19.12 | Owner: postponed ט׳ באב (starts מוצאי שבת) → card from Friday morning "במוצאי שבת: תשעה באב", Shabbat "הערב, במוצאי שבת", then "היום". Wording computed per moment. No card for תענית בכורות; Yom Kippur keeps its festival card. | Owner |
+| 19.12 | Location stays pinned to the community's place; the member changes it with the chip (CTO recommendation; no auto-detect). | CTO / owner open question |
+| 19.12 | Owner: reminders on the fast times like everywhere (P200 sheet): tap "תחילת הצום"/"צאת הצום" → reminder (e.g. an hour before to wake and eat); lead up to 120 min for fasts; "רק הצום הזה"/"קבוע". All-methods page via a small link. | Owner |
