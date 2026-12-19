@@ -14,3 +14,4 @@
 | 19.12 | Owner correction: no מנחה on the fast card — only start and end (times from the same engine/place as the זמני היום card). Mincha stays in זמני התפילות. | Owner |
 | 19.12 | Owner: for now the card ships with the hard-coded rules (both cards may appear if a gabbai turned on a fast section). Next design (tomorrow): ~10 days before a fast the gabbai is offered the default card and when it will launch; he can ignore, keep, or change how long before it appears. | Owner |
 | 19.12 | Deployed 0.1.216 (card) 22:19; owner saw it on his phone: 'very good'. 0.1.217: zman page — no ✓/olive after 'הזמן עבר'; moments (הנץ, שקיעה, חצות) hold 'הגיע' 5 min (others 30). | Owner |
+| 19.12 | Owner: the card states the method: a footer 'הזמנים לפי …' (start by the member's day definition — named as 'השיטה שלכם' when it differs from the default; end = community's הזמן המקובל); tapping it opens the day-definition setting. | Owner |
