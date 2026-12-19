@@ -12,3 +12,4 @@
 | 19.12 | Location stays pinned to the community's place; the member changes it with the chip (CTO recommendation; no auto-detect). | CTO / owner open question |
 | 19.12 | Owner: reminders on the fast times like everywhere (P200 sheet): tap "תחילת הצום"/"צאת הצום" → reminder (e.g. an hour before to wake and eat); lead up to 120 min for fasts; "רק הצום הזה"/"קבוע". All-methods page via a small link. | Owner |
 | 19.12 | Owner correction: no מנחה on the fast card — only start and end (times from the same engine/place as the זמני היום card). Mincha stays in זמני התפילות. | Owner |
+| 19.12 | Owner: for now the card ships with the hard-coded rules (both cards may appear if a gabbai turned on a fast section). Next design (tomorrow): ~10 days before a fast the gabbai is offered the default card and when it will launch; he can ignore, keep, or change how long before it appears. | Owner |
