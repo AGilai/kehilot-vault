@@ -1,3 +1,5 @@
+> **Current release sync — 20.12:** 0.1.221 published on dev and iOS/Android OTA; PR49 merged/shipped disabled, live migration pending. PR50 (P204/P205) is still open and unpublished. See [[handoffs/2026-12-20-release-sync]] and [[topics/one-phone]]; older board entries below are historical where superseded.
+
 <!-- Owner notes for the status board (~/tools/kehilot-board). Kept by the main Kehilot session. Simple markdown: #, -, [ ], **bold**, `code`. -->
 # בעבודה (30.11)
 - **תזכורת לאסף, יום ראשון 13.12:** להחליף את מפתח ההעלאה ל־Google Play (play-559, עבר בצ׳אט ב־10.12): מפתח חדש, ומחיקת הישן.
