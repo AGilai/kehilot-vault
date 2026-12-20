@@ -20,3 +20,4 @@
 | 17.12 | Button wording (owner): 'הפסק לתזכר' (stop) and 'הזכר שוב' (keep nudging). | Owner |
 | 17.12 | Deployed 0.1.212 (weekdays by dates) and 0.1.213 (P200 stage 1 + P201). | CTO |
 | 17.12 | Deployed 0.1.214: Friday-morning weekday rows count for reminders (Shacharit had skipped to Sunday); the sheet computes its dates once per open (took ~2 s). | CTO |
+| 20.12 | **Notifications are the core of the app (owner, on Noam's PR #50):** keep the automatic system prompt on first opening and nudge; "לא עכשיו" brings the card back later; a person who refuses/dismisses notifications is told he will miss the community's updates, and may still refuse (an explicit confirm). PR #50's removal of the automatic prompt is rejected. The card + decline step go through the designer and an owner-approved frame. | owner |
