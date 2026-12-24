@@ -6,4 +6,10 @@ decisions: "[[decisions/seats]]"
 
 Decisions: [[decisions/seats]]
 
-No design frame found for this topic.
+## P209 · שבת שלמה בנגיעה אחת (seats one-tap)
+- Date: 2026-12-24 (Israel time) · owner request 24.12 · status: awaiting owner approval
+- Source: `~/work/kehilot/design/mockups/frames/P209-seats-one-tap.html` (strings: `P209-strings.md` next to it)
+- Hub: http://localhost:4000/a/p209-seats-one-tap/
+- Once one prayer is answered, the single "הבא" becomes two buttons: "אותו דבר לכל השבת · שליחה" (copies the answer to the other prayer and sends, one tap) and "תשובה אחרת לשבת בבוקר ‹" (today's next). Works both ways (morning first too); a mixed release/claim week keeps the single "הבא".
+
+![[designs/img/P209-seats-one-tap.jpg]]
