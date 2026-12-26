@@ -12,3 +12,4 @@ Design: [[designs/P103-mazaltov-compose]]
 | 18.11 | "עם": a name field only; inline box editing: gabbai only; child chips show age (gabbai only) |  |
 | 18.11 | Wording: "לרגל" everywhere (לרגל אירוסי / נישואי / הולדת); grandparents "של נכדם / נכדתם" | 4 mazal tov / 3 condolence wordings for v1 |
 | 18.11 | Child chips keep the tree's first name; gabbai edits via "שם אחר" | closed |
+| 26.12 | Owner (report 01MAPP3X): when the celebrating/mourning family is not on the app (or the message is not linked to a family), don't do a silent one-tap join: say "can't send, they're not on the app — send via WhatsApp?" and open WhatsApp with the person's text | CR, needs designer frame |
