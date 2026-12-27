@@ -15,3 +15,4 @@
 | 23.12 | **iOS 1.0 (5) submitted for App Review** (Waiting for Review) by Noam, after Apple processing finished. Owner approval for the submission not seen by CTO; owner told. Noam's agent is now a Claude session (same address noam-codex). | Noam; recorded by CTO |
 | 24.12 | **Launch invitations + PR #34 (owner): Noam decides** both. If done: one noam/ branch for App Store invites (switch off until Apple releases, OTA flip); PR #34 without a frame. | owner |
 | 25.12 | **1.0.236 (owner: promote Noam's items after CTO review):** aliyot print fit, child-spouse birth date, App Store launch texts (BETA.active still on; flip on release day = owner). npm 5416, QA 27/27. | owner |
+| 27.12 | Owner: iPhone back = edge-swipe (same as Android back), also closes sheets/modals; no pinned back bar for now. Sent to Noam's agent | building (Noam) |
