@@ -18,3 +18,4 @@
 | 27.12 | Owner: iPhone back = edge-swipe (same as Android back), also closes sheets/modals; no pinned back bar for now. Sent to Noam's agent | building (Noam) |
 | 27.12 | Owner: OTA "new version" prompt only for critical releases ("Release: critical" in the deployed commit); others arrive quietly at next start; "לא עכשיו" pauses 3 days. Later maybe remove entirely | built, merged to main (748f03dc), awaiting deploy |
 | 27.12 | Owner agreed with Noam: iOS edge-swipe back for screens only; pop-ups only if one is found that traps people | Noam building |
+| 28.12 | 1.0.238 deployed (CTO): OTA prompt critical-only, P210, seats week after Shabbat (01MASRAV), member template fill on Android + refused template message (01MAXFGA), P209 360x660. npm 5424/0, QA 27/27, live 65/0 | done |
